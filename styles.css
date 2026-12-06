@@ -392,6 +392,49 @@
     cursor: default;
 }
 
+.signup-block .feedback-form {
+    display: none;
+    gap: 8px;
+    width: 100%;
+}
+
+.signup-block .feedback-form.open {
+    display: flex;
+    align-items: center;
+}
+
+.signup-block .feedback-input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: inherit;
+}
+
+.signup-block .feedback-submit {
+    padding: 10px 14px;
+    background-color: #2d5a2d; /* Dark green background */
+    color: white;
+    border: 1px solid #c3e6cb;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.signup-block .feedback-submit:hover {
+    background-color: #1a4d1a;
+}
+
+.signup-block .feedback-submit.submitted {
+    background-color: #2d5a2d;
+    color: white;
+    cursor: default;
+}
+
   
 .mobile-card-container {
     display: none;

@@ -156,6 +156,10 @@
                                 <button type="submit">Sign-up</button>
                             </form>
                             <button type="button" class="feedback-button">Feedback</button>
+                            <div class="feedback-form">
+                                <input type="text" class="feedback-input" placeholder="Type your feedback" maxlength="500">
+                                <button type="button" class="feedback-submit">Send</button>
+                            </div>
                         </div>
 
                         <script>
@@ -188,13 +192,37 @@
                             })
 
                             const feedbackButton = formSection.querySelector('.feedback-button')
+                            const feedbackForm = formSection.querySelector('.feedback-form')
+                            const feedbackInput = formSection.querySelector('.feedback-input')
+                            const feedbackSubmit = formSection.querySelector('.feedback-submit')
+
                             feedbackButton.addEventListener('click', () => {
+                              feedbackForm.classList.toggle('open')
+                              if (feedbackForm.classList.contains('open')) {
+                                  feedbackInput.focus()
+                              }
+                            })
+
+                            feedbackInput.addEventListener('keydown', e => {
+                              if (e.key === 'Enter') {
+                                  feedbackSubmit.click()
+                              }
+                            })
+
+                            feedbackSubmit.addEventListener('click', () => {
+                              const feedbackText = feedbackInput.value.trim()
+                              if (!feedbackText) {
+                                  feedbackInput.focus()
+                                  return
+                              }
+
                               const feedbackData = new FormData()
-                              feedbackData.append('feedback', 'leapdeck-index')
+                              feedbackData.append('feedback', feedbackText)
                               feedbackData.append('page', window.location.href)
 
-                              feedbackButton.classList.add('submitted')
-                              feedbackButton.textContent = 'Feedback'
+                              feedbackSubmit.classList.add('submitted')
+                              feedbackSubmit.textContent = 'Sent'
+                              feedbackInput.disabled = true
 
                               const existingFeedbackMessage = formSection.querySelector('.feedback-thank-you')
                               if (existingFeedbackMessage) {
@@ -606,6 +634,10 @@
                                 <button type="submit">Sign-up</button>
                             </form>
                             <button type="button" class="feedback-button">Feedback</button>
+                            <div class="feedback-form">
+                                <input type="text" class="feedback-input" placeholder="Type your feedback" maxlength="500">
+                                <button type="button" class="feedback-submit">Send</button>
+                            </div>
                         </div>
 
                         <script>
@@ -638,13 +670,37 @@
                             })
 
                             const feedbackButtonMobile = formSectionMobile.querySelector('.feedback-button')
+                            const feedbackFormMobile = formSectionMobile.querySelector('.feedback-form')
+                            const feedbackInputMobile = formSectionMobile.querySelector('.feedback-input')
+                            const feedbackSubmitMobile = formSectionMobile.querySelector('.feedback-submit')
+
                             feedbackButtonMobile.addEventListener('click', () => {
+                              feedbackFormMobile.classList.toggle('open')
+                              if (feedbackFormMobile.classList.contains('open')) {
+                                  feedbackInputMobile.focus()
+                              }
+                            })
+
+                            feedbackInputMobile.addEventListener('keydown', e => {
+                              if (e.key === 'Enter') {
+                                  feedbackSubmitMobile.click()
+                              }
+                            })
+
+                            feedbackSubmitMobile.addEventListener('click', () => {
+                              const feedbackTextMobile = feedbackInputMobile.value.trim()
+                              if (!feedbackTextMobile) {
+                                  feedbackInputMobile.focus()
+                                  return
+                              }
+
                               const feedbackDataMobile = new FormData()
-                              feedbackDataMobile.append('feedback', 'leapdeck-index')
+                              feedbackDataMobile.append('feedback', feedbackTextMobile)
                               feedbackDataMobile.append('page', window.location.href)
 
-                              feedbackButtonMobile.classList.add('submitted')
-                              feedbackButtonMobile.textContent = 'Feedback'
+                              feedbackSubmitMobile.classList.add('submitted')
+                              feedbackSubmitMobile.textContent = 'Sent'
+                              feedbackInputMobile.disabled = true
 
                               const existingFeedbackMessageMobile = formSectionMobile.querySelector('.feedback-thank-you')
                               if (existingFeedbackMessageMobile) {
