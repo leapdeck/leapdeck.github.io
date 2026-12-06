@@ -401,11 +401,12 @@
 .signup-block .feedback-form.open {
     display: flex;
     align-items: center;
+    justify-content: center;
 }
 
 .signup-block .feedback-input {
-    flex: 1;
-    min-width: 0;
+    width: 200px; /* Same width as the email input */
+    flex: none;
     padding: 10px;
     border: 1px solid #ccc;
     border-radius: 5px;
