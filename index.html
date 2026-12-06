@@ -155,11 +155,12 @@
                                 <input name="email" type="email" placeholder="Email" required>
                                 <button type="submit">Sign-up</button>
                             </form>
-                            <a class="feedback-button" href="https://script.google.com/macros/s/AKfycbxJVNaGFPnsBTpWJ8KZd-0PycJWyKM5HuwkFf3L-dAg28pPN-F3ybXSW1_cXTc9xKg/exec" target="_blank">Feedback</a>
+                            <button type="button" class="feedback-button">Feedback</button>
                         </div>
 
                         <script>
                             const scriptURL = 'https://script.google.com/macros/s/AKfycbzrnCuWNsdFHS2M2rgE2cihPLWJAduwRfGjvZrIPkY2cJ5QX8u2MrQ984au5l3SKJLS/exec'
+                            const feedbackScriptURL = 'https://script.google.com/macros/s/AKfycbxJVNaGFPnsBTpWJ8KZd-0PycJWyKM5HuwkFf3L-dAg28pPN-F3ybXSW1_cXTc9xKg/exec'
                             const form = document.forms['submit-to-google-sheet']
                             const submitButton = form.querySelector('button[type="submit"]')
                             const formSection = document.querySelector('.form-section')
@@ -184,6 +185,30 @@
                               fetch(scriptURL, { method: 'POST', body: new FormData(form)})
                                 .then(response => console.log('Success!', response))
                                 .catch(error => console.error('Error!', error.message))
+                            })
+
+                            const feedbackButton = formSection.querySelector('.feedback-button')
+                            feedbackButton.addEventListener('click', () => {
+                              const feedbackData = new FormData()
+                              feedbackData.append('feedback', 'leapdeck-index')
+                              feedbackData.append('page', window.location.href)
+
+                              feedbackButton.classList.add('submitted')
+                              feedbackButton.textContent = 'Feedback'
+
+                              const existingFeedbackMessage = formSection.querySelector('.feedback-thank-you')
+                              if (existingFeedbackMessage) {
+                                  existingFeedbackMessage.remove()
+                              }
+
+                              const feedbackThankYou = document.createElement('div')
+                              feedbackThankYou.className = 'thank-you-message feedback-thank-you'
+                              feedbackThankYou.textContent = "Thank you for your feedback."
+                              formSection.appendChild(feedbackThankYou)
+
+                              fetch(feedbackScriptURL, { method: 'POST', body: feedbackData})
+                                .then(response => console.log('Feedback Success!', response))
+                                .catch(error => console.error('Feedback Error!', error.message))
                             })
                           </script>
                     </div>
@@ -580,11 +605,12 @@
                                 <input name="email" type="email" placeholder="Email" required>
                                 <button type="submit">Sign-up</button>
                             </form>
-                            <a class="feedback-button" href="https://script.google.com/macros/s/AKfycbxJVNaGFPnsBTpWJ8KZd-0PycJWyKM5HuwkFf3L-dAg28pPN-F3ybXSW1_cXTc9xKg/exec" target="_blank">Feedback</a>
+                            <button type="button" class="feedback-button">Feedback</button>
                         </div>
 
                         <script>
                             const scriptURLMobile = 'https://script.google.com/macros/s/AKfycbzrnCuWNsdFHS2M2rgE2cihPLWJAduwRfGjvZrIPkY2cJ5QX8u2MrQ984au5l3SKJLS/exec'
+                            const feedbackScriptURLMobile = 'https://script.google.com/macros/s/AKfycbxJVNaGFPnsBTpWJ8KZd-0PycJWyKM5HuwkFf3L-dAg28pPN-F3ybXSW1_cXTc9xKg/exec'
                             const formMobile = document.forms['submit-to-google-sheet-mobile']
                             const submitButtonMobile = formMobile.querySelector('button[type="submit"]')
                             const formSectionMobile = document.querySelector('.form-area-mobile')
@@ -609,6 +635,30 @@
                               fetch(scriptURLMobile, { method: 'POST', body: new FormData(formMobile)})
                                 .then(response => console.log('Success!', response))
                                 .catch(error => console.error('Error!', error.message))
+                            })
+
+                            const feedbackButtonMobile = formSectionMobile.querySelector('.feedback-button')
+                            feedbackButtonMobile.addEventListener('click', () => {
+                              const feedbackDataMobile = new FormData()
+                              feedbackDataMobile.append('feedback', 'leapdeck-index')
+                              feedbackDataMobile.append('page', window.location.href)
+
+                              feedbackButtonMobile.classList.add('submitted')
+                              feedbackButtonMobile.textContent = 'Feedback'
+
+                              const existingFeedbackMessageMobile = formSectionMobile.querySelector('.feedback-thank-you')
+                              if (existingFeedbackMessageMobile) {
+                                  existingFeedbackMessageMobile.remove()
+                              }
+
+                              const feedbackThankYouMobile = document.createElement('div')
+                              feedbackThankYouMobile.className = 'thank-you-message feedback-thank-you'
+                              feedbackThankYouMobile.textContent = "Thank you for your feedback."
+                              formSectionMobile.appendChild(feedbackThankYouMobile)
+
+                              fetch(feedbackScriptURLMobile, { method: 'POST', body: feedbackDataMobile})
+                                .then(response => console.log('Feedback Success!', response))
+                                .catch(error => console.error('Feedback Error!', error.message))
                             })
                           </script>
                           <a href="#" class="about-link-mobile" id="aboutLinkMobile">About</a>

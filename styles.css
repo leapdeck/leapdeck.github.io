@@ -365,22 +365,31 @@
     gap: 10px;
 }
 
-.feedback-button {
+.signup-block .feedback-button {
     display: block;
+    width: 100%;
     padding: 10px 20px;
     background-color: #d4edda; /* Light green background */
     color: #2d5a2d; /* Dark green text */
     border: 1px solid #c3e6cb;
     border-radius: 5px;
+    font-family: inherit;
+    font-size: inherit;
     text-decoration: none;
     text-align: center;
     cursor: pointer;
     transition: background-color 0.3s ease;
 }
 
-.feedback-button:hover {
+.signup-block .feedback-button:hover {
     background-color: #b7dfc0; /* Slightly darker light green on hover */
     color: #2d5a2d;
+}
+
+.signup-block .feedback-button.submitted {
+    background-color: #d4edda;
+    color: #2d5a2d;
+    cursor: default;
 }
 
   
