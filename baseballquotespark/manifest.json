@@ -1,11 +1,11 @@
 {
-    "name": "Baseball Bits",
-    "short_name": "BaseballBits",
+    "name": "Baseball QuoteSpark",
+    "short_name": "BaseballQuoteSpark",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#1E3C72",
     "theme_color": "#1E3C72",
-    "description": "Baseball Bits — Flutter quote slider",
+    "description": "Baseball QuoteSpark — Flutter quote slider",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

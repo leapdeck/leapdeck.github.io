@@ -43925,7 +43925,7 @@ return s},
 $S:512}
 A.I0.prototype={
 M(a){var s=null
-return new A.zl(B.abi,"Baseball QuoteFloat",A.uC(s,A.axM(B.ah,s,s,B.DE),!0,A.aBi(A.aD())),!1,s)}}
+return new A.zl(B.abi,"Baseball QuoteSpark",A.uC(s,A.axM(B.ah,s,s,B.DE),!0,A.aBi(A.aD())),!1,s)}}
 A.FE.prototype={
 ao(){return new A.Vi()}}
 A.Vi.prototype={
