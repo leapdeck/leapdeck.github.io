@@ -1,0 +1,35 @@
+{
+    "name": "AI Model Viewscope",
+    "short_name": "Viewscope",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#FFFFE0",
+    "theme_color": "#454D32",
+    "description": "Estimate GPU RAM needs and explore the world of AI models.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
