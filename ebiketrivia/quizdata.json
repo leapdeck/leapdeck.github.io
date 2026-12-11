@@ -1,0 +1,530 @@
+{
+  "Models": [
+    {
+      "question": "Which company produces the Turbo Vado and Turbo Levo e-bikes?",
+      "answer": "Specialized",
+      "wrongoption1": "Trek",
+      "wrongoption2": "Giant",
+      "wrongoption3": "Cannondale",
+      "wrongoption4": "Cube"
+    },
+    {
+      "question": "Which brand is known for the XP and XP Trike folding-style e-bikes?",
+      "answer": "Lectric eBikes",
+      "wrongoption1": "Rad Power Bikes",
+      "wrongoption2": "Aventon",
+      "wrongoption3": "Ride1Up",
+      "wrongoption4": "Juiced"
+    },
+    {
+      "question": "Which company makes the Ride1Up 500 and Roadster models?",
+      "answer": "Ride1Up",
+      "wrongoption1": "Aventon",
+      "wrongoption2": "Lectric",
+      "wrongoption3": "Rad Power",
+      "wrongoption4": "NIU"
+    },
+    {
+      "question": "Which brand produces the Cowboy 4 and Cowboy Classic?",
+      "answer": "Cowboy",
+      "wrongoption1": "VanMoof",
+      "wrongoption2": "Gocycle",
+      "wrongoption3": "Brompton",
+      "wrongoption4": "Cube"
+    },
+    {
+      "question": "Which Dutch company created the S5 and S3 e-bikes with automatic features?",
+      "answer": "VanMoof",
+      "wrongoption1": "Cowboy",
+      "wrongoption2": "Riese & Muller",
+      "wrongoption3": "Kalkhoff",
+      "wrongoption4": "Gazelle"
+    },
+    {
+      "question": "Which company makes the RadRover and RadRunner electric bikes?",
+      "answer": "Rad Power Bikes",
+      "wrongoption1": "Lectric",
+      "wrongoption2": "Aventon",
+      "wrongoption3": "Ride1Up",
+      "wrongoption4": "Juiced"
+    },
+    {
+      "question": "Which brand offers the Pace and Sinch urban e-bikes?",
+      "answer": "Aventon",
+      "wrongoption1": "Ride1Up",
+      "wrongoption2": "Lectric",
+      "wrongoption3": "Rad Power",
+      "wrongoption4": "NIU"
+    },
+    {
+      "question": "Which German e-MTB brand produces the SDURO and Flyon lines?",
+      "answer": "Haibike",
+      "wrongoption1": "Cube",
+      "wrongoption2": "Giant",
+      "wrongoption3": "Trek",
+      "wrongoption4": "Specialized"
+    }
+  ],
+  "Events": [
+    {
+      "question": "Which organization governs the UCI E-Bike World Championships?",
+      "answer": "UCI",
+      "wrongoption1": "UCI MTB World Cup",
+      "wrongoption2": "EWS",
+      "wrongoption3": "IMBA",
+      "wrongoption4": "USA Cycling"
+    },
+    {
+      "question": "In which French town are the UCI E-Bike World Championships held?",
+      "answer": "Les Gets",
+      "wrongoption1": "Chamonix",
+      "wrongoption2": "Val di Sole",
+      "wrongoption3": "Nove Mesto",
+      "wrongoption4": "Valbadia"
+    },
+    {
+      "question": "Which California festival hosts the Sea Otter E-Bike Classics?",
+      "answer": "Sea Otter Classic",
+      "wrongoption1": "Mammoth Games",
+      "wrongoption2": "Trek Dirt Fest",
+      "wrongoption3": "Crankworx Whistler",
+      "wrongoption4": "Enduro Jamboree"
+    },
+    {
+      "question": "Which New Zealand event is known for e-MTB racing in Rotorua?",
+      "answer": "E-Bike Livequal",
+      "wrongoption1": "Crankworx Rotorua",
+      "wrongoption2": "Enduro Jamboree",
+      "wrongoption3": "Dirt Fest NZ",
+      "wrongoption4": "Summer of Speed"
+    },
+    {
+      "question": "What does EWS-E stand for in e-mountain bike racing?",
+      "answer": "Enduro World Series - Electric",
+      "wrongoption1": "Enduro World Series - Elite",
+      "wrongoption2": "European World Series - Electric",
+      "wrongoption3": "Enduro World Series Extra",
+      "wrongoption4": "Electric Weekend Series"
+    },
+    {
+      "question": "Which discipline do e-bikes race at the UCI E-Bike World Championships?",
+      "answer": "Downhill",
+      "wrongoption1": "Cross-country",
+      "wrongoption2": "Enduro",
+      "wrongoption3": "Four-cross",
+      "wrongoption4": "Pump track"
+    },
+    {
+      "question": "Which Austrian event is Red Bull's e-mountain bike downhill festival?",
+      "answer": "Red Bull Joyride",
+      "wrongoption1": "Red Bull Rampage",
+      "wrongoption2": "Red Bull Hardline",
+      "wrongoption3": "Red Bull Formation",
+      "wrongoption4": "Red Bull Defile"
+    },
+    {
+      "question": "Which U.S. race series added an e-bike division at Sea Otter?",
+      "answer": "E-Bike Enduro Series",
+      "wrongoption1": "ProEnduro Series",
+      "wrongoption2": "Enduro World Series",
+      "wrongoption3": "NEDCC",
+      "wrongoption4": "Shenendoah gravity series"
+    }
+  ],
+  "Motors": [
+    {
+      "question": "Which mid-drive motor is the most widely used in performance eMTBs?",
+      "answer": "Bosch Performance Line CX",
+      "wrongoption1": "Bafang BBS02",
+      "wrongoption2": "Tongsheng",
+      "wrongoption3": "Gocycle",
+      "wrongoption4": "BionX"
+    },
+    {
+      "question": "Which brand's EP8 and EP801 motors are popular on eMTBs?",
+      "answer": "Shimano",
+      "wrongoption1": "Bosch",
+      "wrongoption2": "Yamaha",
+      "wrongoption3": "Brose",
+      "wrongoption4": "Fazua"
+    },
+    {
+      "question": "Which motor system is famous for its ultra-light Ride 60 for road bikes?",
+      "answer": "Fazua",
+      "wrongoption1": "TQ",
+      "wrongoption2": "Mahle",
+      "wrongoption3": "Brose",
+      "wrongoption4": "Bafang"
+    },
+    {
+      "question": "Which company makes the HPR120S and HPR50 mid-drive motors?",
+      "answer": "TQ",
+      "wrongoption1": "Fazua",
+      "wrongoption2": "Mahle",
+      "wrongoption3": "Brose",
+      "wrongoption4": "Yamaha"
+    },
+    {
+      "question": "Which brand produces the PW-X3 and PW-ST mid-drive motors?",
+      "answer": "Yamaha",
+      "wrongoption1": "Bosch",
+      "wrongoption2": "Shimano",
+      "wrongoption3": "Fazua",
+      "wrongoption4": "Bafang"
+    },
+    {
+      "question": "Which Chinese motor maker produces the popular M-series mid-drives?",
+      "answer": "Bafang",
+      "wrongoption1": "Tongsheng",
+      "wrongoption2": "MXUS",
+      "wrongoption3": "Gooloo",
+      "wrongoption4": "GMAC"
+    },
+    {
+      "question": "Which company makes the Drive S and Drive M belt-driven motors?",
+      "answer": "Brose",
+      "wrongoption1": "Bosch",
+      "wrongoption2": "Yamaha",
+      "wrongoption3": "Fazua",
+      "wrongoption4": "Mahle"
+    },
+    {
+      "question": "Which German supplier makes the lightweight X20 and X35 motors?",
+      "answer": "Mahle",
+      "wrongoption1": "TQ",
+      "wrongoption2": "Fazua",
+      "wrongoption3": "Bosch",
+      "wrongoption4": "Brose"
+    }
+  ],
+  "Mountain": [
+    {
+      "question": "What does 'eMTB' stand for?",
+      "answer": "Electric Mountain Bike",
+      "wrongoption1": "Electric Motor Trail Bike",
+      "wrongoption2": "Extreme Mountain Bike",
+      "wrongoption3": "Enduro Mountain Bike",
+      "wrongoption4": "E-Bike Mountain Trail"
+    },
+    {
+      "question": "Which US e-bike class is pedal-assist only with a 20 mph limit?",
+      "answer": "Class 1",
+      "wrongoption1": "Class 2",
+      "wrongoption2": "Class 3",
+      "wrongoption3": "Class 4",
+      "wrongoption4": "Class 5"
+    },
+    {
+      "question": "Which US e-bike class allows a throttle and a 20 mph limit?",
+      "answer": "Class 2",
+      "wrongoption1": "Class 1",
+      "wrongoption2": "Class 3",
+      "wrongoption3": "Class 4",
+      "wrongoption4": "Class 5"
+    },
+    {
+      "question": "Which US e-bike class allows pedal-assist up to 28 mph?",
+      "answer": "Class 3",
+      "wrongoption1": "Class 1",
+      "wrongoption2": "Class 2",
+      "wrongoption3": "Class 4",
+      "wrongoption4": "Class 5"
+    },
+    {
+      "question": "Why do most e-MTBs use very wide, knobby tires?",
+      "answer": "For traction and control at higher speeds and extra weight",
+      "wrongoption1": "To look more aggressive",
+      "wrongoption2": "Because regulators require it",
+      "wrongoption3": "To increase pedal efficiency only",
+      "wrongoption4": "To reduce rolling resistance"
+    },
+    {
+      "question": "Where is the motor typically positioned on a performance eMTB?",
+      "answer": "Mid-drive at the bottom bracket",
+      "wrongoption1": "Front hub",
+      "wrongoption2": "Rear hub",
+      "wrongoption3": "Top tube",
+      "wrongoption4": "Seat post"
+    },
+    {
+      "question": "Which brake type is standard on performance e-MTBs?",
+      "answer": "Hydraulic disc brakes",
+      "wrongoption1": "Rim brakes",
+      "wrongoption2": "Coaster brakes",
+      "wrongoption3": "Mechanical disc",
+      "wrongoption4": "Drum brakes"
+    },
+    {
+      "question": "What is a 'full-power' eMTB?",
+      "answer": "A bike whose motor assists pedaling up to the legal limit without a throttle",
+      "wrongoption1": "A bike with the highest watt motor available",
+      "wrongoption2": "A downhill-only e-bike",
+      "wrongoption3": "A bike with no pedal assist",
+      "wrongoption4": "A cargo e-bike"
+    }
+  ],
+  "Parts": [
+    {
+      "question": "What does 'Wh' measure on an e-bike battery?",
+      "answer": "Energy capacity in watt-hours",
+      "wrongoption1": "Motor weight",
+      "wrongoption2": "Top speed",
+      "wrongoption3": "Range in miles",
+      "wrongoption4": "Charge time"
+    },
+    {
+      "question": "Motor torque on e-bikes is measured in what unit?",
+      "answer": "Newton-meters (Nm)",
+      "wrongoption1": "Watts",
+      "wrongoption2": "Volts",
+      "wrongoption3": "Amps",
+      "wrongoption4": "RPM"
+    },
+    {
+      "question": "What does 'PAS' stand for on an e-bike?",
+      "answer": "Pedal Assist System",
+      "wrongoption1": "Power Assist Switch",
+      "wrongoption2": "Pedal Angle Sensor",
+      "wrongoption3": "Power And Speed",
+      "wrongoption4": "Pedal Activation System"
+    },
+    {
+      "question": "Which sensor measures how hard the rider is pedaling?",
+      "answer": "Torque sensor",
+      "wrongoption1": "Cadence sensor",
+      "wrongoption2": "Speed sensor",
+      "wrongoption3": "Heart-rate sensor",
+      "wrongoption4": "Gyro sensor"
+    },
+    {
+      "question": "What is 'walk assist' on an e-bike?",
+      "answer": "A mode that powers the bike slowly to help you walk it uphill",
+      "wrongoption1": "A mode for jogging beside the bike",
+      "wrongoption2": "A hill-climb training program",
+      "wrongoption3": "A folding-bike feature",
+      "wrongoption4": "A carrying rack accessory"
+    },
+    {
+      "question": "What does the 'Boost' button on an e-bike display do?",
+      "answer": "Temporarily provides maximum motor assistance",
+      "wrongoption1": "Locks the bike electronically",
+      "wrongoption2": "Charges the battery faster",
+      "wrongoption3": "Sounds the horn",
+      "wrongoption4": "Engages four-wheel drive"
+    },
+    {
+      "question": "What is a 'smart battery'?",
+      "answer": "A battery with an app connection for diagnostics and range data",
+      "wrongoption1": "A battery that charges itself",
+      "wrongoption2": "A battery made of solid-state cells only",
+      "wrongoption3": "A battery with a built-in motor",
+      "wrongoption4": "A second battery in the frame"
+    },
+    {
+      "question": "What does a 'geared hub motor' use internally?",
+      "answer": "Planetary gears to multiply torque",
+      "wrongoption1": "A belt drive",
+      "wrongoption2": "A CVT transmission",
+      "wrongoption3": "Magnetic levitation",
+      "wrongoption4": "A chain drive"
+    }
+  ],
+  "Charging": [
+    {
+      "question": "What is the most common battery voltage on modern US e-bikes?",
+      "answer": "48 volts",
+      "wrongoption1": "12 volts",
+      "wrongoption2": "24 volts",
+      "wrongoption3": "110 volts",
+      "wrongoption4": "220 volts"
+    },
+    {
+      "question": "How is watt-hour (Wh) capacity calculated?",
+      "answer": "Volts multiplied by amp-hours",
+      "wrongoption1": "Watts multiplied by hours ridden",
+      "wrongoption2": "Amps multiplied by miles",
+      "wrongoption3": "Volts divided by amps",
+      "wrongoption4": "Watts plus volts"
+    },
+    {
+      "question": "How long does a typical 500Wh e-bike battery take to fully charge?",
+      "answer": "About 4 to 6 hours",
+      "wrongoption1": "About 30 minutes",
+      "wrongoption2": "About 24 hours",
+      "wrongoption3": "Under 1 hour",
+      "wrongoption4": "About 2 days"
+    },
+    {
+      "question": "What is the benefit of a 4 amp charger over a 2 amp charger?",
+      "answer": "It charges the battery roughly twice as fast",
+      "wrongoption1": "It makes the motor more powerful",
+      "wrongoption2": "It extends battery lifespan",
+      "wrongoption3": "It adds throttle capability",
+      "wrongoption4": "It increases top speed"
+    },
+    {
+      "question": "At what charge level should an e-bike battery be stored long-term?",
+      "answer": "Around 30% to 60%",
+      "wrongoption1": "Always at 100%",
+      "wrongoption2": "Always at 0%",
+      "wrongoption3": "Exactly 12.5%",
+      "wrongoption4": "It does not matter"
+    },
+    {
+      "question": "Why should you avoid charging an e-bike battery in freezing temperatures?",
+      "answer": "Cold reduces charging efficiency and can damage the cells",
+      "wrongoption1": "The charger will overheat",
+      "wrongoption2": "The battery becomes magnetic",
+      "wrongoption3": "It voids the motor warranty",
+      "wrongoption4": "It drains the battery instantly"
+    },
+    {
+      "question": "Which cell chemistry dominates modern e-bike batteries?",
+      "answer": "Lithium-ion (NMC/LFP)",
+      "wrongoption1": "Lead-acid",
+      "wrongoption2": "Nickel-cadmium",
+      "wrongoption3": "Alkaline",
+      "wrongoption4": "Zinc-carbon"
+    },
+    {
+      "question": "Approximately how many full charge cycles do lithium e-bike batteries last?",
+      "answer": "500 to 1000 cycles",
+      "wrongoption1": "10 to 20 cycles",
+      "wrongoption2": "50 cycles",
+      "wrongoption3": "Over 10,000 cycles",
+      "wrongoption4": "Only one cycle"
+    }
+  ],
+  "Speeds": [
+    {
+      "question": "What is the maximum assisted speed for a US Class 1 e-bike?",
+      "answer": "20 mph",
+      "wrongoption1": "15 mph",
+      "wrongoption2": "28 mph",
+      "wrongoption3": "30 mph",
+      "wrongoption4": "45 mph"
+    },
+    {
+      "question": "What is the maximum speed for a US Class 2 e-bike with throttle?",
+      "answer": "20 mph",
+      "wrongoption1": "28 mph",
+      "wrongoption2": "25 mph",
+      "wrongoption3": "30 mph",
+      "wrongoption4": "35 mph"
+    },
+    {
+      "question": "What is the maximum pedal-assist speed for a US Class 3 e-bike?",
+      "answer": "28 mph",
+      "wrongoption1": "20 mph",
+      "wrongoption2": "30 mph",
+      "wrongoption3": "45 mph",
+      "wrongoption4": "15 mph"
+    },
+    {
+      "question": "What is the standard pedal-assist speed limit for e-bikes in Europe?",
+      "answer": "25 km/h",
+      "wrongoption1": "45 km/h",
+      "wrongoption2": "30 km/h",
+      "wrongoption3": "20 km/h",
+      "wrongoption4": "15 km/h"
+    },
+    {
+      "question": "What is a 'speed pedelec' or S-Pedelec?",
+      "answer": "An e-bike that assists up to about 45 km/h",
+      "wrongoption1": "A bike with a 2000W motor",
+      "wrongoption2": "A folding e-bike",
+      "wrongoption3": "A cargo e-bike",
+      "wrongoption4": "A bike with no speed limit"
+    },
+    {
+      "question": "In Germany, e-bikes that assist above 25 km/h are classified as what?",
+      "answer": "Mopeds (requiring registration/insurance)",
+      "wrongoption1": "Bicycles",
+      "wrongoption2": "Motorcycles",
+      "wrongoption3": "Scooters only",
+      "wrongoption4": "Unregulated vehicles"
+    },
+    {
+      "question": "What top speed do many high-performance off-road e-bikes like the Sur Ron reach?",
+      "answer": "Around 45 to 50 mph",
+      "wrongoption1": "20 mph",
+      "wrongoption2": "28 mph",
+      "wrongoption3": "15 mph",
+      "wrongoption4": "100 mph"
+    },
+    {
+      "question": "Above what speed must most US Class 3 e-bike riders typically be 16 or older?",
+      "answer": "No age requirement",
+      "wrongoption1": "16 years old",
+      "wrongoption2": "18 years old",
+      "wrongoption3": "21 years old",
+      "wrongoption4": "13 years old"
+    }
+  ],
+  "Innovations": [
+    {
+      "question": "What did torque sensors improve over older cadence sensors?",
+      "answer": "A natural, responsive pedal feel",
+      "wrongoption1": "Top speed",
+      "wrongoption2": "Battery size",
+      "wrongoption3": "Frame weight only",
+      "wrongoption4": "Charging time"
+    },
+    {
+      "question": "Which innovation lets VanMoof bikes shift gears automatically?",
+      "answer": "Automatic/enviolo continuously variable hub",
+      "wrongoption1": "Manual derailleur",
+      "wrongoption2": "Single-speed cog",
+      "wrongoption3": "Belt fixed gear",
+      "wrongoption4": "Friction shifter"
+    },
+    {
+      "question": "What does 'OTA update' mean for an e-bike?",
+      "answer": "Over-the-air firmware updates sent wirelessly",
+      "wrongoption1": "On-the-axle battery change",
+      "wrongoption2": "Open throttle assist",
+      "wrongoption3": "Over-the-air charging",
+      "wrongoption4": "One-time activation"
+    },
+    {
+      "question": "What is an 'enviolo' or NuVinci hub?",
+      "answer": "A continuously variable transmission with no fixed gears",
+      "wrongoption1": "A standard cassette",
+      "wrongoption2": "A single-speed freewheel",
+      "wrongoption3": "A fixed gear",
+      "wrongoption4": "A belt drive"
+    },
+    {
+      "question": "Which innovation do premium e-bikes use for lighter weight motors?",
+      "answer": "SL (super light) motors under ~2.5 kg",
+      "wrongoption1": "Larger hub motors",
+      "wrongoption2": "Dual mid-drives",
+      "wrongoption3": "Bigger batteries",
+      "wrongoption4": "Steel frames"
+    },
+    {
+      "question": "What is 'dual battery' capability on some e-bikes?",
+      "answer": "A second battery that extends range",
+      "wrongoption1": "Two motors for AWD",
+      "wrongoption2": "Two chargers included",
+      "wrongoption3": "A backup throttle",
+      "wrongoption4": "Twin displays"
+    },
+    {
+      "question": "Which brand is known for app-connected 'smart' e-bikes with GPS tracking?",
+      "answer": "VanMoof",
+      "wrongoption1": "Brompton",
+      "wrongoption2": "Gocycle",
+      "wrongoption3": "Tern",
+      "wrongoption4": "Dahon"
+    },
+    {
+      "question": "What advantage does a carbon belt drive offer over a chain?",
+      "answer": "Clean, quiet, low-maintenance power transfer",
+      "wrongoption1": "More gears",
+      "wrongoption2": "Lower cost",
+      "wrongoption3": "Heavier weight",
+      "wrongoption4": "No maintenance"
+    }
+  ]
+}
