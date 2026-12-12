@@ -1,0 +1,281 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+}
+
+.scene {
+    perspective: 1500px;
+    width: 400px;
+    height: 560px;
+}
+
+.card {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    transform: rotateX(10deg) rotateY(-10deg);
+    transition: transform 0.1s ease-out;
+    cursor: grab;
+}
+
+.card:active {
+    cursor: grabbing;
+}
+
+.card-inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+}
+
+.card-front {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    backface-visibility: hidden;
+    transform-style: preserve-3d;
+}
+
+.card-border {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(145deg, 
+        #ffd700 0%, 
+        #ff8c00 15%, 
+        #ffd700 30%, 
+        #ffed4e 45%, 
+        #ffd700 60%, 
+        #ff8c00 75%, 
+        #ffd700 90%, 
+        #ff6b00 100%);
+    border-radius: 20px;
+    padding: 8px;
+    box-shadow: 
+        0 0 30px rgba(255, 215, 0, 0.5),
+        0 0 60px rgba(255, 140, 0, 0.3),
+        inset 0 0 20px rgba(255, 255, 255, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.card-border::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, 
+        transparent 30%, 
+        rgba(255, 255, 255, 0.4) 50%, 
+        transparent 70%);
+    pointer-events: none;
+    animation: shimmer 3s infinite;
+}
+
+@keyframes shimmer {
+    0% { transform: translateX(-100%) rotate(45deg); }
+    100% { transform: translateX(100%) rotate(45deg); }
+}
+
+.card-inner-border {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, #1a1a2e 0%, #0d1b2a 100%);
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.card-header {
+    text-align: center;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid rgba(255, 215, 0, 0.5);
+}
+
+.brand-name {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ffd700;
+    text-shadow: 
+        0 0 10px rgba(255, 215, 0, 0.8),
+        0 0 20px rgba(255, 215, 0, 0.5);
+    letter-spacing: 3px;
+    margin-bottom: 5px;
+}
+
+.model-name {
+    font-size: 48px;
+    font-weight: 900;
+    color: #ffffff;
+    text-shadow: 
+        0 0 15px rgba(255, 255, 255, 0.8),
+        0 0 30px rgba(255, 215, 0, 0.6);
+    letter-spacing: 2px;
+}
+
+.image-area {
+    width: 100%;
+    height: 220px;
+    background: linear-gradient(135deg, 
+        #2d3436 0%, 
+        #636e72 50%, 
+        #2d3436 100%);
+    border-radius: 12px;
+    margin-bottom: 15px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid rgba(255, 215, 0, 0.6);
+    box-shadow: 
+        inset 0 0 30px rgba(0, 0, 0, 0.5),
+        0 0 15px rgba(255, 215, 0, 0.3);
+}
+
+.holographic-effect {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg,
+        rgba(255, 0, 0, 0.2) 0%,
+        rgba(255, 255, 0, 0.2) 16.66%,
+        rgba(0, 255, 0, 0.2) 33.33%,
+        rgba(0, 255, 255, 0.2) 50%,
+        rgba(0, 0, 255, 0.2) 66.66%,
+        rgba(255, 0, 255, 0.2) 83.33%,
+        rgba(255, 0, 0, 0.2) 100%);
+    background-size: 400% 400%;
+    animation: holographic 8s ease infinite;
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+@keyframes holographic {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.car-image {
+    width: 90%;
+    height: 90%;
+    object-fit: contain;
+    position: relative;
+    z-index: 1;
+    filter: drop-shadow(0 5px 15px rgba(0, 0, 0, 0.5));
+}
+
+.specs-section {
+    background: linear-gradient(180deg, rgba(255, 215, 0, 0.1) 0%, rgba(0, 0, 0, 0.3) 100%);
+    border-radius: 10px;
+    padding: 12px;
+    border: 1px solid rgba(255, 215, 0, 0.3);
+    margin-bottom: 12px;
+}
+
+.spec-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.spec-row:last-child {
+    border-bottom: none;
+}
+
+.spec-label {
+    font-size: 14px;
+    color: #ffd700;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.spec-value {
+    font-size: 16px;
+    color: #ffffff;
+    font-weight: bold;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10px;
+}
+
+.rarity-badge {
+    background: linear-gradient(135deg, #ffd700 0%, #ff8c00 100%);
+    color: #1a1a2e;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+}
+
+.card-number {
+    color: #ffd700;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.instructions {
+    margin-top: 30px;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 14px;
+    text-align: center;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 500px) {
+    .scene {
+        width: 320px;
+        height: 450px;
+    }
+    
+    .brand-name {
+        font-size: 22px;
+    }
+    
+    .model-name {
+        font-size: 38px;
+    }
+    
+    .image-area {
+        height: 170px;
+    }
+    
+    .spec-label {
+        font-size: 12px;
+    }
+    
+    .spec-value {
+        font-size: 14px;
+    }
+}
