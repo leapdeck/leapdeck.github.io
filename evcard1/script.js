@@ -7,6 +7,11 @@ let previousX = 0;
 let previousY = 0;
 let rotateX = 10;
 let rotateY = -10;
+let detailIsDragging = false;
+let detailPreviousX = 0;
+let detailPreviousY = 0;
+let detailRotateX = 10;
+let detailRotateY = -10;
 let evCompanies = [];
 let brandModels = {};
 
@@ -192,6 +197,10 @@ function showCarDetail(brandName, model) {
     detailCard.style.display = 'block';
     setTimeout(() => {
         detailCard.classList.add('show');
+        // Reset detail card rotation
+        detailRotateX = 10;
+        detailRotateY = -10;
+        detailCard.style.transform = `translate(-50%, -50%) scale(1) rotateX(${detailRotateX}deg) rotateY(${detailRotateY}deg)`;
     }, 100);
     
     // Add close button functionality
@@ -200,6 +209,36 @@ function showCarDetail(brandName, model) {
     closeBtn.innerHTML = '×';
     closeBtn.onclick = () => hideCarDetail();
     detailCard.appendChild(closeBtn);
+    
+    // Add drag rotation for detail card
+    detailCard.addEventListener('mousedown', (e) => {
+        detailIsDragging = true;
+        detailPreviousX = e.clientX;
+        detailPreviousY = e.clientY;
+    });
+    
+    document.addEventListener('mousemove', (e) => {
+        if (!detailIsDragging) return;
+        
+        const deltaX = e.clientX - detailPreviousX;
+        const deltaY = e.clientY - detailPreviousY;
+        
+        detailRotateY += deltaX * 0.5;
+        detailRotateX -= deltaY * 0.5;
+        
+        // Limit rotation to prevent flipping
+        detailRotateX = Math.max(-60, Math.min(60, detailRotateX));
+        detailRotateY = Math.max(-60, Math.min(60, detailRotateY));
+        
+        detailCard.style.transform = `translate(-50%, -50%) scale(1) rotateX(${detailRotateX}deg) rotateY(${detailRotateY}deg)`;
+        
+        detailPreviousX = e.clientX;
+        detailPreviousY = e.clientY;
+    });
+    
+    document.addEventListener('mouseup', () => {
+        detailIsDragging = false;
+    });
 }
 
 // Hide detailed car card
