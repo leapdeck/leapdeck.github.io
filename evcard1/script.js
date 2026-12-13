@@ -156,7 +156,64 @@ function displayModels(brandName) {
                 </div>
             </div>
         `;
+        
+        // Add click event listener
+        modelCard.addEventListener('click', () => {
+            showCarDetail(brandName, model);
+        });
+        
         modelsScroll.appendChild(modelCard);
+    });
+}
+
+// Show detailed car card
+function showCarDetail(brandName, model) {
+    // Create modal overlay
+    const overlay = document.createElement('div');
+    overlay.className = 'car-detail-overlay';
+    overlay.innerHTML = `
+        <div class="car-detail-card">
+            <button class="close-btn" onclick="this.closest('.car-detail-overlay').remove()">×</button>
+            <div class="car-detail-header">
+                <h2>${brandName}</h2>
+                <h3>${model.model}</h3>
+            </div>
+            <div class="car-detail-specs">
+                <div class="detail-spec-row">
+                    <span class="detail-label">Range</span>
+                    <span class="detail-value">${model.range}</span>
+                </div>
+                <div class="detail-spec-row">
+                    <span class="detail-label">Battery</span>
+                    <span class="detail-value">${model.battery}</span>
+                </div>
+                <div class="detail-spec-row">
+                    <span class="detail-label">DC Charging</span>
+                    <span class="detail-value">${model.DCCharging}</span>
+                </div>
+                <div class="detail-spec-row">
+                    <span class="detail-label">0-100 mph</span>
+                    <span class="detail-value">${model.accelerateto100}</span>
+                </div>
+                <div class="detail-spec-row">
+                    <span class="detail-label">Power</span>
+                    <span class="detail-value">${model.power}</span>
+                </div>
+                <div class="detail-spec-row">
+                    <span class="detail-label">Drivetrain</span>
+                    <span class="detail-value">${model.drivetrain}</span>
+                </div>
+            </div>
+        </div>
+    `;
+    
+    document.body.appendChild(overlay);
+    
+    // Close on overlay click
+    overlay.addEventListener('click', (e) => {
+        if (e.target === overlay) {
+            overlay.remove();
+        }
     });
 }
 
