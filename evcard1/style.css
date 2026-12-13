@@ -332,7 +332,7 @@ body {
 @media (max-width: 500px) {
     .scene {
         width: 320px;
-        height: 700px;
+        height: 600px;
     }
     
     .card-border {
@@ -353,7 +353,28 @@ body {
     }
     
     .image-area {
-        height: 140px;
+        height: 70px;
+    }
+    
+    .specs-section {
+        display: flex;
+        flex-wrap: wrap;
+        padding: 2px;
+        margin-bottom: 2px;
+    }
+    
+    .spec-row {
+        width: 50%;
+        padding: 0 0;
+    }
+    
+    .spec-row:nth-child(odd) {
+        border-right: 1px solid rgba(255, 215, 0, 0.2);
+        padding-right: 2px;
+    }
+    
+    .spec-row:nth-child(even) {
+        padding-left: 2px;
     }
     
     .spec-label {
@@ -362,22 +383,6 @@ body {
     
     .spec-value {
         font-size: 5px;
-    }
-    
-    .specs-section {
-        grid-template-columns: 1fr 1fr;
-        padding: 2px;
-        gap: 1px;
-        margin-bottom: 2px;
-    }
-    
-    .spec-row {
-        padding: 0 0;
-    }
-    
-    .spec-row:nth-child(odd) {
-        border-right: 1px solid rgba(255, 215, 0, 0.2);
-        padding-right: 2px;
     }
     
     .card-footer {
