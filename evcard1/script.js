@@ -16,10 +16,8 @@ async function loadEVCompanies() {
         const data = await response.json();
         evCompanies = data.ev_companies;
         populateDropdown();
-        return true;
     } catch (error) {
         console.error('Error loading EV companies:', error);
-        return false;
     }
 }
 
@@ -89,7 +87,7 @@ function updateCard(company) {
     document.getElementById('spec-capacity').textContent = company.annual_production_capacity;
     
     // Update card number
-    document.getElementById('card-number').textContent = `${String(companySelect.value).padStart(3, '0')}/030`;
+    document.getElementById('card-number').textContent = `${String(companySelect.value).padStart(3, '0')}/031`;
 }
 
 // Event listener for dropdown change
@@ -101,16 +99,7 @@ companySelect.addEventListener('change', (e) => {
 });
 
 // Initialize
-async function initializeApp() {
-    const loaded = await loadEVCompanies();
-    if (loaded && evCompanies.length > 0) {
-        // Select BYD as default company (index 0 since Tesla was removed)
-        companySelect.value = '0';
-        updateCard(evCompanies[0]);
-    }
-}
-
-initializeApp();
+loadEVCompanies();
 
 // Mouse events
 scene.addEventListener('mousedown', (e) => {

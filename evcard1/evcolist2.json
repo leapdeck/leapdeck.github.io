@@ -1,6 +1,23 @@
 {
   "ev_companies": [
     {
+      "name": "Tesla, Inc.",
+      "location": "Austin, Texas, USA",
+      "vehicle_types": "Sedans, SUVs, Trucks, Semi",
+      "system_processor": "Tesla HW4 / AI4 FSD",
+      "year_founded": "July 2003",
+      "highest_ev_range": "405 mi (EPA, Model S LR)",
+      "number_of_patents": "Over 3,800 global patents",
+      "ticker_symbol": "NASDAQ: TSLA",
+      "type_of_battery": "4680 Li-ion, LFP, NCA",
+      "manufacturing_city": "Austin, Fremont, Shanghai",
+      "charging_connector_type": "NACS, CCS2",
+      "autonomy_level": "L2+ FSD; L4 Cybercab",
+      "max_charging_speed": "325 kW (V4 Supercharger)",
+      "battery_voltage_architecture": "400V (3/Y); 800V (Cybertruck)",
+      "annual_production_capacity": "Over 2,350,000 units"
+    },
+    {
       "name": "BYD Company Limited",
       "location": "Shenzhen, Guangdong, China",
       "vehicle_types": "Hatchbacks, Sedans, SUVs, MPVs",
