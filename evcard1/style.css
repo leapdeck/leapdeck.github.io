@@ -333,6 +333,14 @@ body {
         width: 100%;
         max-width: 400px;
     }
+    
+    .spec-row:nth-child(odd) {
+        background: rgba(144, 238, 144, 0.15);
+    }
+    
+    .spec-row:nth-child(even) {
+        background: rgba(144, 238, 144, 0.05);
+    }
 }
 
 @media (max-width: 500px) {
