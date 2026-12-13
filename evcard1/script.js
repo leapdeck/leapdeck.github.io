@@ -168,53 +168,59 @@ function displayModels(brandName) {
 
 // Show detailed car card
 function showCarDetail(brandName, model) {
-    // Create modal overlay
-    const overlay = document.createElement('div');
-    overlay.className = 'car-detail-overlay';
-    overlay.innerHTML = `
-        <div class="car-detail-card">
-            <button class="close-btn" onclick="this.closest('.car-detail-overlay').remove()">×</button>
-            <div class="car-detail-header">
-                <h2>${brandName}</h2>
-                <h3>${model.model}</h3>
-            </div>
-            <div class="car-detail-specs">
-                <div class="detail-spec-row">
-                    <span class="detail-label">Range</span>
-                    <span class="detail-value">${model.range}</span>
-                </div>
-                <div class="detail-spec-row">
-                    <span class="detail-label">Battery</span>
-                    <span class="detail-value">${model.battery}</span>
-                </div>
-                <div class="detail-spec-row">
-                    <span class="detail-label">DC Charging</span>
-                    <span class="detail-value">${model.DCCharging}</span>
-                </div>
-                <div class="detail-spec-row">
-                    <span class="detail-label">0-100 mph</span>
-                    <span class="detail-value">${model.accelerateto100}</span>
-                </div>
-                <div class="detail-spec-row">
-                    <span class="detail-label">Power</span>
-                    <span class="detail-value">${model.power}</span>
-                </div>
-                <div class="detail-spec-row">
-                    <span class="detail-label">Drivetrain</span>
-                    <span class="detail-value">${model.drivetrain}</span>
-                </div>
-            </div>
-        </div>
-    `;
+    const card = document.getElementById('card');
+    const detailCard = document.getElementById('detail-card');
     
-    document.body.appendChild(overlay);
+    // Stop auto-rotation
+    autoRotate = false;
     
-    // Close on overlay click
-    overlay.addEventListener('click', (e) => {
-        if (e.target === overlay) {
-            overlay.remove();
-        }
-    });
+    // Zoom out main card
+    card.classList.add('zoomed-out');
+    
+    // Populate detail card
+    document.getElementById('detail-brand').textContent = brandName.toUpperCase();
+    document.getElementById('detail-model').textContent = model.model.toUpperCase();
+    document.getElementById('detail-range').textContent = model.range;
+    document.getElementById('detail-battery').textContent = model.battery;
+    document.getElementById('detail-dc').textContent = model.DCCharging;
+    document.getElementById('detail-0-100').textContent = model.accelerateto100;
+    document.getElementById('detail-power').textContent = model.power;
+    document.getElementById('detail-drivetrain').textContent = model.drivetrain;
+    document.getElementById('detail-number').textContent = `${String(companySelect.value).padStart(3, '0')}/030`;
+    
+    // Show detail card
+    detailCard.style.display = 'block';
+    setTimeout(() => {
+        detailCard.classList.add('show');
+    }, 100);
+    
+    // Add close button functionality
+    const closeBtn = document.createElement('button');
+    closeBtn.className = 'close-detail-btn';
+    closeBtn.innerHTML = '×';
+    closeBtn.onclick = () => hideCarDetail();
+    detailCard.appendChild(closeBtn);
+}
+
+// Hide detailed car card
+function hideCarDetail() {
+    const card = document.getElementById('card');
+    const detailCard = document.getElementById('detail-card');
+    
+    // Hide detail card
+    detailCard.classList.remove('show');
+    setTimeout(() => {
+        detailCard.style.display = 'none';
+        // Remove close button
+        const closeBtn = detailCard.querySelector('.close-detail-btn');
+        if (closeBtn) closeBtn.remove();
+        
+        // Zoom back in main card
+        card.classList.remove('zoomed-out');
+        
+        // Resume auto-rotation
+        autoRotate = true;
+    }, 500);
 }
 
 // Event listener for dropdown change
