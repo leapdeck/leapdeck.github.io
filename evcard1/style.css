@@ -262,6 +262,12 @@ body {
 .spec-row:nth-child(odd) {
     border-right: 1px solid rgba(255, 215, 0, 0.2);
     padding-right: 4px;
+    background: rgba(144, 238, 144, 0.15);
+}
+
+.spec-row:nth-child(even) {
+    padding-left: 4px;
+    background: rgba(144, 238, 144, 0.05);
 }
 
 .spec-row:last-child {
@@ -371,10 +377,12 @@ body {
     .spec-row:nth-child(odd) {
         border-right: 1px solid rgba(255, 215, 0, 0.2);
         padding-right: 2px;
+        background: rgba(144, 238, 144, 0.15);
     }
     
     .spec-row:nth-child(even) {
         padding-left: 2px;
+        background: rgba(144, 238, 144, 0.05);
     }
     
     .spec-label {
