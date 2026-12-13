@@ -332,6 +332,35 @@ body {
         width: 100%;
         max-width: 400px;
     }
+    
+    .specs-section {
+        display: flex;
+        flex-wrap: wrap;
+        padding: 3px;
+        margin-bottom: 3px;
+    }
+    
+    .spec-row {
+        width: 50%;
+        padding: 1px 0;
+    }
+    
+    .spec-row:nth-child(odd) {
+        border-right: 1px solid rgba(255, 215, 0, 0.2);
+        padding-right: 3px;
+    }
+    
+    .spec-row:nth-child(even) {
+        padding-left: 3px;
+    }
+    
+    .spec-label {
+        font-size: 6px;
+    }
+    
+    .spec-value {
+        font-size: 7px;
+    }
 }
 
 @media (max-width: 500px) {
@@ -361,14 +390,6 @@ body {
         height: 70px;
     }
     
-    .spec-label {
-        font-size: 4px;
-    }
-    
-    .spec-value {
-        font-size: 5px;
-    }
-    
     .specs-section {
         display: flex;
         flex-wrap: wrap;
@@ -388,6 +409,14 @@ body {
     
     .spec-row:nth-child(even) {
         padding-left: 2px;
+    }
+    
+    .spec-label {
+        font-size: 4px;
+    }
+    
+    .spec-value {
+        font-size: 5px;
     }
     
     .card-footer {
