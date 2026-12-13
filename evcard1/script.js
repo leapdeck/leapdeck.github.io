@@ -12,6 +12,7 @@ let detailPreviousX = 0;
 let detailPreviousY = 0;
 let detailRotateX = 10;
 let detailRotateY = -10;
+let detailCardVisible = false;
 let evCompanies = [];
 let brandModels = {};
 
@@ -176,8 +177,9 @@ function showCarDetail(brandName, model) {
     const card = document.getElementById('card');
     const detailCard = document.getElementById('detail-card');
     
-    // Stop auto-rotation
+    // Stop auto-rotation and set flag
     autoRotate = false;
+    detailCardVisible = true;
     
     // Zoom out main card
     card.classList.add('zoomed-out');
@@ -257,7 +259,8 @@ function hideCarDetail() {
         // Zoom back in main card
         card.classList.remove('zoomed-out');
         
-        // Resume auto-rotation
+        // Reset flag and resume auto-rotation
+        detailCardVisible = false;
         autoRotate = true;
     }, 500);
 }
@@ -285,13 +288,14 @@ initializeApp();
 
 // Mouse events
 scene.addEventListener('mousedown', (e) => {
+    if (detailCardVisible) return; // Don't allow main card interaction when detail card is visible
     isDragging = true;
     previousX = e.clientX;
     previousY = e.clientY;
 });
 
 document.addEventListener('mousemove', (e) => {
-    if (!isDragging) return;
+    if (!isDragging || detailCardVisible) return;
     
     const deltaX = e.clientX - previousX;
     const deltaY = e.clientY - previousY;
@@ -315,13 +319,14 @@ document.addEventListener('mouseup', () => {
 
 // Touch events for mobile
 scene.addEventListener('touchstart', (e) => {
+    if (detailCardVisible) return; // Don't allow main card interaction when detail card is visible
     isDragging = true;
     previousX = e.touches[0].clientX;
     previousY = e.touches[0].clientY;
 });
 
 document.addEventListener('touchmove', (e) => {
-    if (!isDragging) return;
+    if (!isDragging || detailCardVisible) return;
     
     const deltaX = e.touches[0].clientX - previousX;
     const deltaY = e.touches[0].clientY - previousY;
@@ -347,15 +352,19 @@ document.addEventListener('touchend', () => {
 let autoRotate = true;
 
 scene.addEventListener('mouseenter', () => {
-    autoRotate = false;
+    if (!detailCardVisible) {
+        autoRotate = false;
+    }
 });
 
 scene.addEventListener('mouseleave', () => {
-    autoRotate = true;
+    if (!detailCardVisible) {
+        autoRotate = true;
+    }
 });
 
 function autoRotateCard() {
-    if (autoRotate && !isDragging) {
+    if (autoRotate && !isDragging && !detailCardVisible) {
         rotateY += 0.2;
         if (rotateY > 60) rotateY = -60;
         card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
