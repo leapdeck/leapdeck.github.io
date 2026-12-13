@@ -8,6 +8,7 @@ let previousY = 0;
 let rotateX = 10;
 let rotateY = -10;
 let evCompanies = [];
+let brandModels = {};
 
 // Load EV companies from JSON
 async function loadEVCompanies() {
@@ -18,6 +19,17 @@ async function loadEVCompanies() {
         populateDropdown();
     } catch (error) {
         console.error('Error loading EV companies:', error);
+    }
+}
+
+// Load brand models from JSON
+async function loadBrandModels() {
+    try {
+        const response = await fetch('brandmodellist1.json');
+        const data = await response.json();
+        brandModels = data.brand_models;
+    } catch (error) {
+        console.error('Error loading brand models:', error);
     }
 }
 
@@ -96,6 +108,56 @@ function updateCard(company) {
     } else {
         cardFront.classList.remove('light-green');
     }
+    
+    // Display models for this brand
+    displayModels(company.name);
+}
+
+// Display models for the selected brand
+function displayModels(brandName) {
+    const modelsScroll = document.getElementById('models-scroll');
+    modelsScroll.innerHTML = '';
+    
+    const models = brandModels[brandName];
+    if (!models || models.length === 0) {
+        modelsScroll.innerHTML = '<p style="color: #ffd700; text-align: center; padding: 20px;">No models available for this brand</p>';
+        return;
+    }
+    
+    models.forEach(model => {
+        const modelCard = document.createElement('div');
+        modelCard.className = 'model-card';
+        modelCard.innerHTML = `
+            <div class="model-name">${model.model}</div>
+            <div class="model-specs">
+                <div class="model-spec">
+                    <span class="model-spec-label">Range:</span>
+                    <span class="model-spec-value">${model.range}</span>
+                </div>
+                <div class="model-spec">
+                    <span class="model-spec-label">Battery:</span>
+                    <span class="model-spec-value">${model.battery}</span>
+                </div>
+                <div class="model-spec">
+                    <span class="model-spec-label">DC Charging:</span>
+                    <span class="model-spec-value">${model.DCCharging}</span>
+                </div>
+                <div class="model-spec">
+                    <span class="model-spec-label">0-100:</span>
+                    <span class="model-spec-value">${model.accelerateto100}</span>
+                </div>
+                <div class="model-spec">
+                    <span class="model-spec-label">Power:</span>
+                    <span class="model-spec-value">${model.power}</span>
+                </div>
+                <div class="model-spec">
+                    <span class="model-spec-label">Drivetrain:</span>
+                    <span class="model-spec-value">${model.drivetrain}</span>
+                </div>
+            </div>
+        `;
+        modelsScroll.appendChild(modelCard);
+    });
 }
 
 // Event listener for dropdown change
@@ -107,11 +169,17 @@ companySelect.addEventListener('change', (e) => {
 });
 
 // Initialize
-loadEVCompanies().then(() => {
-    // Select Audi as default company (index 0)
-    companySelect.value = '0';
-    updateCard(evCompanies[0]);
-});
+async function initializeApp() {
+    await Promise.all([loadEVCompanies(), loadBrandModels()]);
+    
+    if (evCompanies.length > 0) {
+        // Select Audi as default company (index 0)
+        companySelect.value = '0';
+        updateCard(evCompanies[0]);
+    }
+}
+
+initializeApp();
 
 // Mouse events
 scene.addEventListener('mousedown', (e) => {
