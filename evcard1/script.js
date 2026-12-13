@@ -88,6 +88,14 @@ function updateCard(company) {
     
     // Update card number
     document.getElementById('card-number').textContent = `${String(companySelect.value).padStart(3, '0')}/030`;
+    
+    // Add light-green class for Lucid and XPeng
+    const cardFront = document.querySelector('.card-front');
+    if (company.name.includes('Lucid') || company.name.includes('XPeng')) {
+        cardFront.classList.add('light-green');
+    } else {
+        cardFront.classList.remove('light-green');
+    }
 }
 
 // Event listener for dropdown change
