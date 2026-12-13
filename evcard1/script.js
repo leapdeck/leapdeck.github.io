@@ -101,11 +101,16 @@ companySelect.addEventListener('change', (e) => {
 });
 
 // Initialize
-loadEVCompanies().then(() => {
-    // Select BYD as default company (index 0 since Tesla was removed)
-    companySelect.value = '0';
-    updateCard(evCompanies[0]);
-});
+async function initializeApp() {
+    const loaded = await loadEVCompanies();
+    if (loaded && evCompanies.length > 0) {
+        // Select BYD as default company (index 0 since Tesla was removed)
+        companySelect.value = '0';
+        updateCard(evCompanies[0]);
+    }
+}
+
+initializeApp();
 
 // Mouse events
 scene.addEventListener('mousedown', (e) => {
