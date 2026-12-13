@@ -13,6 +13,62 @@ body {
     background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     overflow: hidden;
+    padding: 20px;
+}
+
+.main-container {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.sidebar {
+    width: 300px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid rgba(255, 215, 0, 0.3);
+    border-radius: 15px;
+    padding: 20px;
+    backdrop-filter: blur(10px);
+}
+
+.sidebar h2 {
+    color: #ffd700;
+    font-size: 20px;
+    margin-bottom: 15px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+.company-dropdown {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 14px;
+    background: rgba(0, 0, 0, 0.3);
+    border: 2px solid rgba(255, 215, 0, 0.5);
+    border-radius: 8px;
+    color: #ffffff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.company-dropdown:hover {
+    border-color: #ffd700;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.company-dropdown:focus {
+    outline: none;
+    border-color: #ffd700;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+}
+
+.company-dropdown option {
+    background: #1a1a2e;
+    color: #ffffff;
 }
 
 .scene {
@@ -253,10 +309,22 @@ body {
 }
 
 /* Mobile responsiveness */
+@media (max-width: 900px) {
+    .main-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .sidebar {
+        width: 100%;
+        max-width: 400px;
+    }
+}
+
 @media (max-width: 500px) {
     .scene {
         width: 320px;
-        height: 450px;
+        height: 500px;
     }
     
     .brand-name {
@@ -277,5 +345,13 @@ body {
     
     .spec-value {
         font-size: 14px;
+    }
+    
+    .specs-section {
+        padding: 10px;
+    }
+    
+    .spec-row {
+        padding: 6px 0;
     }
 }
