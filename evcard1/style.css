@@ -335,37 +335,61 @@ body {
         height: 500px;
     }
     
+    .card-border {
+        padding: 5px;
+    }
+    
+    .card-header {
+        margin-bottom: 8px;
+        padding-bottom: 5px;
+    }
+    
     .brand-name {
-        font-size: 22px;
+        font-size: 18px;
     }
     
     .model-name {
-        font-size: 38px;
+        font-size: 32px;
     }
     
     .image-area {
-        height: 170px;
+        height: 110px;
     }
     
     .spec-label {
-        font-size: 8px;
+        font-size: 5px;
     }
     
     .spec-value {
-        font-size: 9px;
+        font-size: 6px;
     }
     
     .specs-section {
-        grid-template-columns: 1fr;
-        padding: 4px;
+        grid-template-columns: 1fr 1fr;
+        padding: 2px;
+        gap: 1px;
+        margin-bottom: 3px;
     }
     
     .spec-row {
-        padding: 2px 0;
+        padding: 0 0;
     }
     
     .spec-row:nth-child(odd) {
-        border-right: none;
-        padding-right: 0;
+        border-right: 1px solid rgba(255, 215, 0, 0.2);
+        padding-right: 2px;
+    }
+    
+    .card-footer {
+        padding-top: 5px;
+    }
+    
+    .rarity-badge {
+        padding: 4px 10px;
+        font-size: 10px;
+    }
+    
+    .card-number {
+        font-size: 12px;
     }
 }
