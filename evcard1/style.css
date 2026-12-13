@@ -378,11 +378,11 @@ body {
     }
     
     .spec-label {
-        font-size: 4px;
+        font-size: 6px;
     }
     
     .spec-value {
-        font-size: 5px;
+        font-size: 8px;
     }
     
     .card-footer {
