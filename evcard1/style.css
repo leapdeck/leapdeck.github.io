@@ -243,17 +243,25 @@ body {
 .specs-section {
     background: linear-gradient(180deg, rgba(255, 215, 0, 0.1) 0%, rgba(0, 0, 0, 0.3) 100%);
     border-radius: 10px;
-    padding: 7px;
+    padding: 5px;
     border: 1px solid rgba(255, 215, 0, 0.3);
-    margin-bottom: 7px;
+    margin-bottom: 5px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
 }
 
 .spec-row {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 5px 0;
+    padding: 3px 0;
     border-bottom: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.spec-row:nth-child(odd) {
+    border-right: 1px solid rgba(255, 215, 0, 0.2);
+    padding-right: 5px;
 }
 
 .spec-row:last-child {
@@ -261,18 +269,18 @@ body {
 }
 
 .spec-label {
-    font-size: 8px;
+    font-size: 6px;
     color: #ffd700;
     font-weight: 600;
     text-transform: uppercase;
-    letter-spacing: 1px;
+    letter-spacing: 0.5px;
 }
 
 .spec-value {
-    font-size: 10px;
+    font-size: 7px;
     color: #ffffff;
     font-weight: bold;
-    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+    text-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
 }
 
 .card-footer {
@@ -340,18 +348,24 @@ body {
     }
     
     .spec-label {
-        font-size: 10px;
+        font-size: 8px;
     }
     
     .spec-value {
-        font-size: 12px;
+        font-size: 9px;
     }
     
     .specs-section {
-        padding: 5px;
+        grid-template-columns: 1fr;
+        padding: 4px;
     }
     
     .spec-row {
-        padding: 3px 0;
+        padding: 2px 0;
+    }
+    
+    .spec-row:nth-child(odd) {
+        border-right: none;
+        padding-right: 0;
     }
 }
