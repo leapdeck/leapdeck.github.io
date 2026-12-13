@@ -143,7 +143,7 @@
     ],
     "XPeng Inc.": [
       {
-        "model": "XPeng P5",
+        "model": "CarSample1",
         "range": "376 mi (CLTC)",
         "battery": "80.9 kWh",
         "DCCharging": "180 kW",
@@ -152,7 +152,7 @@
         "drivetrain": "RWD"
       },
       {
-        "model": "XPeng P7",
+        "model": "CarSample2",
         "range": "400 mi (CLTC)",
         "battery": "80.9 kWh",
         "DCCharging": "180 kW",
@@ -161,30 +161,12 @@
         "drivetrain": "RWD"
       },
       {
-        "model": "XPeng P7+",
+        "model": "CarSample3",
         "range": "469 mi (CLTC)",
         "battery": "80.9 kWh",
         "DCCharging": "180 kW",
         "accelerateto100": "3.7 sec",
         "power": "483 hp",
-        "drivetrain": "RWD"
-      },
-      {
-        "model": "XPeng G9",
-        "range": "357 mi (CLTC)",
-        "battery": "98.5 kWh",
-        "DCCharging": "480 kW",
-        "accelerateto100": "3.0 sec",
-        "power": "710 hp",
-        "drivetrain": "AWD"
-      },
-      {
-        "model": "XPeng G6",
-        "range": "435 mi (CLTC)",
-        "battery": "87.5 kWh",
-        "DCCharging": "280 kW",
-        "accelerateto100": "4.1 sec",
-        "power": "476 hp",
         "drivetrain": "RWD"
       }
     ]
