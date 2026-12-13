@@ -36,29 +36,55 @@ function updateCard(company) {
     document.getElementById('brand-name').textContent = company.name.toUpperCase();
     document.getElementById('model-name').textContent = company.vehicle_types.split(',')[0].trim().toUpperCase();
     
-    // Extract range from highest_ev_range
-    const rangeMatch = company.highest_ev_range.match(/([\d.]+)\s*mi/i);
-    document.getElementById('spec-range').textContent = rangeMatch ? `${rangeMatch[1]} Miles` : company.highest_ev_range;
-    
-    // Extract charging speed from max_charging_speed
-    const chargeMatch = company.max_charging_speed.match(/([\d.]+)\s*kW/i);
-    document.getElementById('spec-charging').textContent = chargeMatch ? `${chargeMatch[1]} kW` : company.max_charging_speed;
-    
-    // Extract charger type from charging_connector_type
-    const chargerTypes = company.charging_connector_type.split(',')[0].trim();
-    document.getElementById('spec-charger').textContent = chargerTypes.toUpperCase();
-    
-    // Extract battery type (first type mentioned)
-    const batteryTypes = company.type_of_battery.split(',')[0].trim();
-    document.getElementById('spec-battery').textContent = batteryTypes;
+    // Populate all spec fields
+    document.getElementById('spec-name').textContent = company.name;
     
     // Location (city part)
     const locationParts = company.location.split(',');
     document.getElementById('spec-location').textContent = locationParts[0].trim();
     
-    // Vehicle type (first type)
-    const vehicleTypes = company.vehicle_types.split(',')[0].trim();
-    document.getElementById('spec-type').textContent = vehicleTypes;
+    // Vehicle types (abbreviated)
+    document.getElementById('spec-vehicle-types').textContent = company.vehicle_types.split(',').slice(0, 2).join(', ');
+    
+    // System processor (abbreviated)
+    document.getElementById('spec-processor').textContent = company.system_processor.split(',')[0].trim();
+    
+    // Year founded
+    document.getElementById('spec-founded').textContent = company.year_founded;
+    
+    // Highest EV range
+    const rangeMatch = company.highest_ev_range.match(/([\d.]+)\s*mi/i);
+    document.getElementById('spec-range').textContent = rangeMatch ? `${rangeMatch[1]} mi` : company.highest_ev_range;
+    
+    // Number of patents
+    document.getElementById('spec-patents').textContent = company.number_of_patents;
+    
+    // Ticker symbol
+    document.getElementById('spec-ticker').textContent = company.ticker_symbol;
+    
+    // Battery type (first type)
+    const batteryTypes = company.type_of_battery.split(',')[0].trim();
+    document.getElementById('spec-battery').textContent = batteryTypes;
+    
+    // Manufacturing city (first location)
+    const manufacturingParts = company.manufacturing_city.split(',');
+    document.getElementById('spec-manufacturing').textContent = manufacturingParts[0].trim();
+    
+    // Charging connector type
+    document.getElementById('spec-charger').textContent = company.charging_connector_type;
+    
+    // Autonomy level
+    document.getElementById('spec-autonomy').textContent = company.autonomy_level;
+    
+    // Max charging speed
+    const chargeMatch = company.max_charging_speed.match(/([\d.]+)\s*kW/i);
+    document.getElementById('spec-charging').textContent = chargeMatch ? `${chargeMatch[1]} kW` : company.max_charging_speed;
+    
+    // Battery voltage architecture
+    document.getElementById('spec-voltage').textContent = company.battery_voltage_architecture;
+    
+    // Annual production capacity
+    document.getElementById('spec-capacity').textContent = company.annual_production_capacity;
     
     // Update card number
     document.getElementById('card-number').textContent = `${String(companySelect.value).padStart(3, '0')}/031`;
