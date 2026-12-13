@@ -1,0 +1,174 @@
+{
+  "brand_models": {
+    "Audi AG": [
+      {
+        "model": "Audi Q4 e-tron",
+        "range": "265 mi (WLTP)",
+        "battery": "82 kWh",
+        "DCCharging": "150 kW",
+        "accelerateto100": "5.2 sec",
+        "power": "299 hp",
+        "drivetrain": "AWD"
+      },
+      {
+        "model": "Audi Q6 e-tron",
+        "range": "310 mi (WLTP)",
+        "battery": "100 kWh",
+        "DCCharging": "270 kW",
+        "accelerateto100": "5.2 sec",
+        "power": "389 hp",
+        "drivetrain": "AWD"
+      },
+      {
+        "model": "Audi A6 e-tron",
+        "range": "470 mi (WLTP)",
+        "battery": "100 kWh",
+        "DCCharging": "270 kW",
+        "accelerateto100": "5.4 sec",
+        "power": "449 hp",
+        "drivetrain": "AWD"
+      },
+      {
+        "model": "Audi e-tron GT",
+        "range": "315 mi (WLTP)",
+        "battery": "105 kWh",
+        "DCCharging": "320 kW",
+        "accelerateto100": "4.1 sec",
+        "power": "637 hp",
+        "drivetrain": "AWD"
+      },
+      {
+        "model": "Audi Q8 e-tron",
+        "range": "330 mi (WLTP)",
+        "battery": "114 kWh",
+        "DCCharging": "270 kW",
+        "accelerateto100": "5.4 sec",
+        "power": "449 hp",
+        "drivetrain": "AWD"
+      }
+    ],
+    "BYD Company Limited": [
+      {
+        "model": "BYD Han EV",
+        "range": "345 mi (CLTC)",
+        "battery": "85.4 kWh",
+        "DCCharging": "150 kW",
+        "accelerateto100": "3.9 sec",
+        "power": "517 hp",
+        "drivetrain": "RWD"
+      },
+      {
+        "model": "BYD Tang EV",
+        "range": "310 mi (CLTC)",
+        "battery": "82.5 kWh",
+        "DCCharging": "180 kW",
+        "accelerateto100": "4.5 sec",
+        "power": "517 hp",
+        "drivetrain": "AWD"
+      },
+      {
+        "model": "BYD Seal EV",
+        "range": "300 mi (CLTC)",
+        "battery": "82.5 kWh",
+        "DCCharging": "150 kW",
+        "accelerateto100": "3.8 sec",
+        "power": "523 hp",
+        "drivetrain": "RWD"
+      },
+      {
+        "model": "BYD Atto 3",
+        "range": "345 mi (CLTC)",
+        "battery": "60.5 kWh",
+        "DCCharging": "88 kW",
+        "accelerateto100": "7.3 sec",
+        "power": "204 hp",
+        "drivetrain": "RWD"
+      },
+      {
+        "model": "BYD Dolphin",
+        "range": "310 mi (CLTC)",
+        "battery": "60.4 kWh",
+        "DCCharging": "88 kW",
+        "accelerateto100": "7.5 sec",
+        "power": "181 hp",
+        "drivetrain": "FWD"
+      }
+    ],
+    "Lucid Group, Inc.": [
+      {
+        "model": "Lucid Air Pure",
+        "range": "419 mi (EPA)",
+        "battery": "88 kWh",
+        "DCCharging": "200 kW",
+        "accelerateto100": "4.2 sec",
+        "power": "480 hp",
+        "drivetrain": "RWD"
+      },
+      {
+        "model": "Lucid Air Touring",
+        "range": "406 mi (EPA)",
+        "battery": "112 kWh",
+        "DCCharging": "300 kW",
+        "accelerateto100": "3.0 sec",
+        "power": "819 hp",
+        "drivetrain": "AWD"
+      },
+      {
+        "model": "Lucid Air Grand Touring",
+        "range": "516 mi (EPA)",
+        "battery": "118 kWh",
+        "DCCharging": "350 kW",
+        "accelerateto100": "3.0 sec",
+        "power": "1120 hp",
+        "drivetrain": "AWD"
+      },
+      {
+        "model": "Lucid Air Sapphire",
+        "range": "427 mi (EPA)",
+        "battery": "118 kWh",
+        "DCCharging": "350 kW",
+        "accelerateto100": "1.89 sec",
+        "power": "1234 hp",
+        "drivetrain": "AWD"
+      },
+      {
+        "model": "Lucid Air Gravity",
+        "range": "450 mi (EPA)",
+        "battery": "112 kWh",
+        "DCCharging": "300 kW",
+        "accelerateto100": "3.4 sec",
+        "power": "828 hp",
+        "drivetrain": "AWD"
+      }
+    ],
+    "XPeng Inc.": [
+      {
+        "model": "CarSample1",
+        "range": "376 mi (CLTC)",
+        "battery": "80.9 kWh",
+        "DCCharging": "180 kW",
+        "accelerateto100": "3.9 sec",
+        "power": "475 hp",
+        "drivetrain": "RWD"
+      },
+      {
+        "model": "CarSample2",
+        "range": "400 mi (CLTC)",
+        "battery": "80.9 kWh",
+        "DCCharging": "180 kW",
+        "accelerateto100": "3.7 sec",
+        "power": "483 hp",
+        "drivetrain": "RWD"
+      },
+      {
+        "model": "CarSample3",
+        "range": "469 mi (CLTC)",
+        "battery": "80.9 kWh",
+        "DCCharging": "180 kW",
+        "accelerateto100": "3.7 sec",
+        "power": "483 hp",
+        "drivetrain": "RWD"
+      }
+    ]
+  }
+}
