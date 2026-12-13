@@ -16,8 +16,10 @@ async function loadEVCompanies() {
         const data = await response.json();
         evCompanies = data.ev_companies;
         populateDropdown();
+        return true;
     } catch (error) {
         console.error('Error loading EV companies:', error);
+        return false;
     }
 }
 
