@@ -1,6 +1,7 @@
 const card = document.getElementById('card');
 const scene = document.querySelector('.scene');
 const companySelect = document.getElementById('company-select');
+const specsSection = document.getElementById('specs-section');
 
 let isDragging = false;
 let previousX = 0;
@@ -8,6 +9,25 @@ let previousY = 0;
 let rotateX = 10;
 let rotateY = -10;
 let evCompanies = [];
+
+// Display every JSON field on the card (label + full value)
+const SPEC_FIELDS = [
+    { key: 'name', label: 'Name' },
+    { key: 'location', label: 'Location' },
+    { key: 'vehicle_types', label: 'Vehicle Types' },
+    { key: 'system_processor', label: 'Processor' },
+    { key: 'year_founded', label: 'Founded' },
+    { key: 'highest_ev_range', label: 'Range' },
+    { key: 'number_of_patents', label: 'Patents' },
+    { key: 'ticker_symbol', label: 'Ticker' },
+    { key: 'type_of_battery', label: 'Battery' },
+    { key: 'manufacturing_city', label: 'Manufacturing' },
+    { key: 'charging_connector_type', label: 'Charger' },
+    { key: 'autonomy_level', label: 'Autonomy' },
+    { key: 'max_charging_speed', label: 'Charging' },
+    { key: 'battery_voltage_architecture', label: 'Voltage' },
+    { key: 'annual_production_capacity', label: 'Capacity' }
+];
 
 // Load EV companies from JSON
 async function loadEVCompanies() {
@@ -33,78 +53,59 @@ function populateDropdown() {
     });
 }
 
-// Update card with selected company info
-function updateCard(company) {
-    document.getElementById('brand-name').textContent = company.name.toUpperCase();
-    document.getElementById('model-name').textContent = company.vehicle_types.split(',')[0].trim().toUpperCase();
-    
-    // Populate all spec fields
-    document.getElementById('spec-name').textContent = company.name;
-    
-    // Location (city part)
-    const locationParts = company.location.split(',');
-    document.getElementById('spec-location').textContent = locationParts[0].trim();
-    
-    // Vehicle types (abbreviated)
-    document.getElementById('spec-vehicle-types').textContent = company.vehicle_types.split(',').slice(0, 2).join(', ');
-    
-    // System processor (abbreviated)
-    document.getElementById('spec-processor').textContent = company.system_processor.split(',')[0].trim();
-    
-    // Year founded
-    document.getElementById('spec-founded').textContent = company.year_founded;
-    
-    // Highest EV range
-    const rangeMatch = company.highest_ev_range.match(/([\d.]+)\s*mi/i);
-    document.getElementById('spec-range').textContent = rangeMatch ? `${rangeMatch[1]} mi` : company.highest_ev_range;
-    
-    // Number of patents
-    document.getElementById('spec-patents').textContent = company.number_of_patents;
-    
-    // Ticker symbol
-    document.getElementById('spec-ticker').textContent = company.ticker_symbol;
-    
-    // Battery type (first type)
-    const batteryTypes = company.type_of_battery.split(',')[0].trim();
-    document.getElementById('spec-battery').textContent = batteryTypes;
-    
-    // Manufacturing city (first location)
-    const manufacturingParts = company.manufacturing_city.split(',');
-    document.getElementById('spec-manufacturing').textContent = manufacturingParts[0].trim();
-    
-    // Charging connector type
-    document.getElementById('spec-charger').textContent = company.charging_connector_type;
-    
-    // Autonomy level
-    document.getElementById('spec-autonomy').textContent = company.autonomy_level;
-    
-    // Max charging speed
-    const chargeMatch = company.max_charging_speed.match(/([\d.]+)\s*kW/i);
-    document.getElementById('spec-charging').textContent = chargeMatch ? `${chargeMatch[1]} kW` : company.max_charging_speed;
-    
-    // Battery voltage architecture
-    document.getElementById('spec-voltage').textContent = company.battery_voltage_architecture;
-    
-    // Annual production capacity
-    document.getElementById('spec-capacity').textContent = company.annual_production_capacity;
-    
-    // Update card number
-    document.getElementById('card-number').textContent = `${String(companySelect.value).padStart(3, '0')}/030`;
+function formatSpecValue(value) {
+    if (value === null || value === undefined || value === '') {
+        return '--';
+    }
+    return String(value);
+}
+
+// Update card with selected company info — full JSON values, no truncation
+function updateCard(company, index) {
+    const primaryType = (company.vehicle_types || '').split(',')[0].trim() || 'EV';
+
+    document.getElementById('brand-name').textContent = (company.name || 'EV COMPANY').toUpperCase();
+    document.getElementById('model-name').textContent = primaryType.toUpperCase();
+
+    specsSection.innerHTML = '';
+
+    SPEC_FIELDS.forEach((field) => {
+        const row = document.createElement('div');
+        row.className = 'spec-row';
+
+        const label = document.createElement('span');
+        label.className = 'spec-label';
+        label.textContent = field.label;
+
+        const value = document.createElement('span');
+        value.className = 'spec-value';
+        value.textContent = formatSpecValue(company[field.key]);
+        value.title = formatSpecValue(company[field.key]);
+
+        row.appendChild(label);
+        row.appendChild(value);
+        specsSection.appendChild(row);
+    });
+
+    const total = String(evCompanies.length).padStart(3, '0');
+    const current = String(Number(index) + 1).padStart(3, '0');
+    document.getElementById('card-number').textContent = `${current}/${total}`;
 }
 
 // Event listener for dropdown change
 companySelect.addEventListener('change', (e) => {
     const selectedIndex = e.target.value;
     if (selectedIndex !== '') {
-        updateCard(evCompanies[selectedIndex]);
+        updateCard(evCompanies[selectedIndex], selectedIndex);
     }
 });
 
 // Initialize
 loadEVCompanies().then(() => {
-    // Select BYD as default company (index 0 since Tesla was removed)
+    if (!evCompanies.length) return;
+    // Select BYD as default company (index 0)
     companySelect.value = '0';
-    updateCard(evCompanies[0]);
+    updateCard(evCompanies[0], 0);
 });
 
 // Mouse events
@@ -116,19 +117,19 @@ scene.addEventListener('mousedown', (e) => {
 
 document.addEventListener('mousemove', (e) => {
     if (!isDragging) return;
-    
+
     const deltaX = e.clientX - previousX;
     const deltaY = e.clientY - previousY;
-    
+
     rotateY += deltaX * 0.5;
     rotateX -= deltaY * 0.5;
-    
+
     // Limit rotation to prevent flipping
     rotateX = Math.max(-60, Math.min(60, rotateX));
     rotateY = Math.max(-60, Math.min(60, rotateY));
-    
+
     card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
-    
+
     previousX = e.clientX;
     previousY = e.clientY;
 });
@@ -142,26 +143,26 @@ scene.addEventListener('touchstart', (e) => {
     isDragging = true;
     previousX = e.touches[0].clientX;
     previousY = e.touches[0].clientY;
-});
+}, { passive: true });
 
 document.addEventListener('touchmove', (e) => {
     if (!isDragging) return;
-    
+
     const deltaX = e.touches[0].clientX - previousX;
     const deltaY = e.touches[0].clientY - previousY;
-    
+
     rotateY += deltaX * 0.5;
     rotateX -= deltaY * 0.5;
-    
+
     // Limit rotation to prevent flipping
     rotateX = Math.max(-60, Math.min(60, rotateX));
     rotateY = Math.max(-60, Math.min(60, rotateY));
-    
+
     card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
-    
+
     previousX = e.touches[0].clientX;
     previousY = e.touches[0].clientY;
-});
+}, { passive: true });
 
 document.addEventListener('touchend', () => {
     isDragging = false;

@@ -12,7 +12,8 @@ body {
     align-items: center;
     background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    overflow: hidden;
+    overflow-x: hidden;
+    overflow-y: auto;
     padding: 20px;
 }
 
@@ -22,6 +23,8 @@ body {
     align-items: flex-start;
     justify-content: center;
     flex-wrap: wrap;
+    width: 100%;
+    max-width: 1100px;
 }
 
 .sidebar {
@@ -73,13 +76,15 @@ body {
 
 .scene {
     perspective: 1500px;
-    width: 400px;
-    height: 650px;
+    width: 420px;
+    height: auto;
+    min-height: 720px;
 }
 
 .card {
     width: 100%;
     height: 100%;
+    min-height: 720px;
     position: relative;
     transform-style: preserve-3d;
     transform: rotateX(10deg) rotateY(-10deg);
@@ -101,26 +106,26 @@ body {
 .card-front {
     width: 100%;
     height: 100%;
-    position: absolute;
+    position: relative;
     backface-visibility: hidden;
     transform-style: preserve-3d;
 }
 
 .card-border {
     width: 100%;
-    height: 100%;
-    background: linear-gradient(145deg, 
-        #ffd700 0%, 
-        #ff8c00 15%, 
-        #ffd700 30%, 
-        #ffed4e 45%, 
-        #ffd700 60%, 
-        #ff8c00 75%, 
-        #ffd700 90%, 
+    min-height: 720px;
+    background: linear-gradient(145deg,
+        #ffd700 0%,
+        #ff8c00 15%,
+        #ffd700 30%,
+        #ffed4e 45%,
+        #ffd700 60%,
+        #ff8c00 75%,
+        #ffd700 90%,
         #ff6b00 100%);
     border-radius: 20px;
     padding: 8px;
-    box-shadow: 
+    box-shadow:
         0 0 30px rgba(255, 215, 0, 0.5),
         0 0 60px rgba(255, 140, 0, 0.3),
         inset 0 0 20px rgba(255, 255, 255, 0.3);
@@ -135,12 +140,13 @@ body {
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(45deg, 
-        transparent 30%, 
-        rgba(255, 255, 255, 0.4) 50%, 
+    background: linear-gradient(45deg,
+        transparent 30%,
+        rgba(255, 255, 255, 0.4) 50%,
         transparent 70%);
     pointer-events: none;
     animation: shimmer 3s infinite;
+    z-index: 2;
 }
 
 @keyframes shimmer {
@@ -150,59 +156,68 @@ body {
 
 .card-inner-border {
     width: 100%;
-    height: 100%;
+    min-height: calc(720px - 16px);
     background: linear-gradient(180deg, #1a1a2e 0%, #0d1b2a 100%);
     border-radius: 15px;
-    padding: 15px;
+    padding: 14px;
     box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    z-index: 1;
 }
 
 .card-header {
     text-align: center;
-    margin-bottom: 15px;
-    padding-bottom: 10px;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
     border-bottom: 2px solid rgba(255, 215, 0, 0.5);
+    flex-shrink: 0;
 }
 
 .brand-name {
-    font-size: 28px;
+    font-size: 18px;
     font-weight: bold;
     color: #ffd700;
-    text-shadow: 
+    text-shadow:
         0 0 10px rgba(255, 215, 0, 0.8),
         0 0 20px rgba(255, 215, 0, 0.5);
-    letter-spacing: 3px;
-    margin-bottom: 5px;
+    letter-spacing: 1.5px;
+    margin-bottom: 4px;
+    line-height: 1.2;
+    word-break: break-word;
 }
 
 .model-name {
-    font-size: 48px;
+    font-size: 22px;
     font-weight: 900;
     color: #ffffff;
-    text-shadow: 
+    text-shadow:
         0 0 15px rgba(255, 255, 255, 0.8),
         0 0 30px rgba(255, 215, 0, 0.6);
-    letter-spacing: 2px;
+    letter-spacing: 1px;
+    line-height: 1.15;
 }
 
 .image-area {
     width: 100%;
-    height: 90px;
-    background: linear-gradient(135deg, 
-        #2d3436 0%, 
-        #636e72 50%, 
+    height: 72px;
+    background: linear-gradient(135deg,
+        #2d3436 0%,
+        #636e72 50%,
         #2d3436 100%);
     border-radius: 12px;
-    margin-bottom: 15px;
+    margin-bottom: 10px;
     position: relative;
     overflow: hidden;
     display: flex;
     justify-content: center;
     align-items: center;
     border: 3px solid rgba(255, 215, 0, 0.6);
-    box-shadow: 
+    box-shadow:
         inset 0 0 30px rgba(0, 0, 0, 0.5),
         0 0 15px rgba(255, 215, 0, 0.3);
+    flex-shrink: 0;
 }
 
 .holographic-effect {
@@ -243,56 +258,53 @@ body {
 .specs-section {
     background: linear-gradient(180deg, rgba(255, 215, 0, 0.1) 0%, rgba(0, 0, 0, 0.3) 100%);
     border-radius: 10px;
-    padding: 4px;
+    padding: 8px;
     border: 1px solid rgba(255, 215, 0, 0.3);
-    margin-bottom: 4px;
-    display: flex;
-    flex-wrap: wrap;
+    margin-bottom: 8px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 8px;
+    flex: 1;
+    align-content: start;
 }
 
 .spec-row {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 2px 0;
-    border-bottom: 1px solid rgba(255, 215, 0, 0.2);
-    width: 50%;
-    box-sizing: border-box;
-}
-
-.spec-row:nth-child(odd) {
-    border-right: 1px solid rgba(255, 215, 0, 0.2);
-    padding-right: 4px;
-}
-
-.spec-row:nth-child(even) {
-    padding-left: 4px;
-}
-
-.spec-row:last-child {
-    border-bottom: none;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 2px;
+    padding: 4px 6px;
+    border: 1px solid rgba(255, 215, 0, 0.15);
+    border-radius: 6px;
+    background: rgba(0, 0, 0, 0.2);
+    min-width: 0;
 }
 
 .spec-label {
-    font-size: 5px;
+    font-size: 9px;
     color: #ffd700;
-    font-weight: 600;
+    font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 0.3px;
+    letter-spacing: 0.4px;
+    line-height: 1.2;
 }
 
 .spec-value {
-    font-size: 6px;
+    font-size: 11px;
     color: #ffffff;
-    font-weight: bold;
-    text-shadow: 0 0 3px rgba(255, 255, 255, 0.5);
+    font-weight: 600;
+    text-shadow: 0 0 3px rgba(255, 255, 255, 0.35);
+    line-height: 1.25;
+    word-break: break-word;
+    overflow-wrap: anywhere;
 }
 
 .card-footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding-top: 10px;
+    padding-top: 8px;
+    flex-shrink: 0;
 }
 
 .rarity-badge {
@@ -321,114 +333,125 @@ body {
     text-align: center;
 }
 
-/* Mobile responsiveness */
+/* Tablet / stacked layout */
 @media (max-width: 900px) {
     .main-container {
         flex-direction: column;
         align-items: center;
     }
-    
+
     .sidebar {
         width: 100%;
-        max-width: 400px;
+        max-width: 420px;
     }
-    
+
+    .scene,
+    .card,
+    .card-border,
+    .card-inner-border {
+        width: 100%;
+        max-width: 420px;
+    }
+
     .specs-section {
-        display: flex;
-        flex-wrap: wrap;
-        padding: 3px;
-        margin-bottom: 3px;
+        grid-template-columns: 1fr 1fr;
+        gap: 6px;
+        padding: 8px;
     }
-    
-    .spec-row {
-        width: 50%;
-        padding: 1px 0;
-    }
-    
-    .spec-row:nth-child(odd) {
-        border-right: 1px solid rgba(255, 215, 0, 0.2);
-        padding-right: 3px;
-    }
-    
-    .spec-row:nth-child(even) {
-        padding-left: 3px;
-    }
-    
+
     .spec-label {
-        font-size: 6px;
+        font-size: 9px;
     }
-    
+
     .spec-value {
-        font-size: 7px;
+        font-size: 11px;
     }
 }
 
+/* Mobile: keep 2-column specs, readable sizes */
 @media (max-width: 500px) {
+    body {
+        padding: 12px;
+        justify-content: flex-start;
+    }
+
     .scene {
-        width: 320px;
-        height: 600px;
+        width: 100%;
+        max-width: 360px;
+        min-height: 0;
     }
-    
+
+    .card,
     .card-border {
-        padding: 4px;
+        min-height: 0;
     }
-    
+
+    .card-inner-border {
+        min-height: 0;
+        padding: 10px;
+    }
+
+    .card-border {
+        padding: 5px;
+    }
+
     .card-header {
-        margin-bottom: 5px;
-        padding-bottom: 3px;
+        margin-bottom: 6px;
+        padding-bottom: 6px;
     }
-    
+
     .brand-name {
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+
+    .model-name {
         font-size: 16px;
     }
-    
-    .model-name {
-        font-size: 28px;
-    }
-    
+
     .image-area {
-        height: 70px;
+        height: 56px;
+        margin-bottom: 8px;
     }
-    
+
     .specs-section {
-        display: flex;
-        flex-wrap: wrap;
-        padding: 2px;
-        margin-bottom: 2px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 5px;
+        padding: 6px;
+        margin-bottom: 6px;
     }
-    
+
     .spec-row {
-        width: 50%;
-        padding: 0 0;
+        padding: 4px 5px;
+        gap: 2px;
     }
-    
-    .spec-row:nth-child(odd) {
-        border-right: 1px solid rgba(255, 215, 0, 0.2);
-        padding-right: 2px;
-    }
-    
-    .spec-row:nth-child(even) {
-        padding-left: 2px;
-    }
-    
+
     .spec-label {
-        font-size: 4px;
+        font-size: 8px;
+        letter-spacing: 0.3px;
     }
-    
+
     .spec-value {
-        font-size: 5px;
+        font-size: 10px;
+        line-height: 1.2;
     }
-    
+
     .card-footer {
-        padding-top: 4px;
+        padding-top: 6px;
     }
-    
+
     .rarity-badge {
-        padding: 3px 8px;
-        font-size: 9px;
+        padding: 4px 10px;
+        font-size: 10px;
     }
-    
+
     .card-number {
-        font-size: 11px;
+        font-size: 12px;
+    }
+
+    .instructions {
+        margin-top: 18px;
+        font-size: 12px;
     }
 }
