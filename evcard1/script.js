@@ -87,7 +87,7 @@ function updateCard(company) {
     document.getElementById('spec-capacity').textContent = company.annual_production_capacity;
     
     // Update card number
-    document.getElementById('card-number').textContent = `${String(companySelect.value).padStart(3, '0')}/031`;
+    document.getElementById('card-number').textContent = `${String(companySelect.value).padStart(3, '0')}/030`;
 }
 
 // Event listener for dropdown change
@@ -99,7 +99,11 @@ companySelect.addEventListener('change', (e) => {
 });
 
 // Initialize
-loadEVCompanies();
+loadEVCompanies().then(() => {
+    // Select Audi as default company (index 0)
+    companySelect.value = '0';
+    updateCard(evCompanies[0]);
+});
 
 // Mouse events
 scene.addEventListener('mousedown', (e) => {

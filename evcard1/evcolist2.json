@@ -1,21 +1,21 @@
 {
   "ev_companies": [
     {
-      "name": "Tesla, Inc.",
-      "location": "Austin, Texas, USA",
-      "vehicle_types": "Sedans, SUVs, Trucks, Semi",
-      "system_processor": "Tesla HW4 / AI4 FSD",
-      "year_founded": "July 2003",
-      "highest_ev_range": "405 mi (EPA, Model S LR)",
-      "number_of_patents": "Over 3,800 global patents",
-      "ticker_symbol": "NASDAQ: TSLA",
-      "type_of_battery": "4680 Li-ion, LFP, NCA",
-      "manufacturing_city": "Austin, Fremont, Shanghai",
-      "charging_connector_type": "NACS, CCS2",
-      "autonomy_level": "L2+ FSD; L4 Cybercab",
-      "max_charging_speed": "325 kW (V4 Supercharger)",
-      "battery_voltage_architecture": "400V (3/Y); 800V (Cybertruck)",
-      "annual_production_capacity": "Over 2,350,000 units"
+      "name": "Audi AG",
+      "location": "Ingolstadt, Bavaria, Germany",
+      "vehicle_types": "Sportbacks, Sedans, SUVs, GTs",
+      "system_processor": "Snapdragon, CARIAD E3 1.2",
+      "year_founded": "July 1909",
+      "highest_ev_range": "470 mi (WLTP, A6 e-tron)",
+      "number_of_patents": "Over 42,000 global patents",
+      "ticker_symbol": "ETR: VOW3 (VW Subsidiary)",
+      "type_of_battery": "Prismatic NCM811 modules",
+      "manufacturing_city": "Ingolstadt, Neckarsulm",
+      "charging_connector_type": "CCS2, NACS/CCS1, GB/T",
+      "autonomy_level": "L2+ Adaptive Driving Asst Plus",
+      "max_charging_speed": "270 kW (PPE) / 320 kW (GT)",
+      "battery_voltage_architecture": "800V PPE; 400V MEB",
+      "annual_production_capacity": "500,000 units"
     },
     {
       "name": "BYD Company Limited",
@@ -220,23 +220,6 @@
       "max_charging_speed": "320 kW sustained DC",
       "battery_voltage_architecture": "800V J1 II & PPE",
       "annual_production_capacity": "180,000 units"
-    },
-    {
-      "name": "Audi AG",
-      "location": "Ingolstadt, Bavaria, Germany",
-      "vehicle_types": "Sportbacks, Sedans, SUVs, GTs",
-      "system_processor": "Snapdragon, CARIAD E3 1.2",
-      "year_founded": "July 1909",
-      "highest_ev_range": "470 mi (WLTP, A6 e-tron)",
-      "number_of_patents": "Over 42,000 global patents",
-      "ticker_symbol": "ETR: VOW3 (VW Subsidiary)",
-      "type_of_battery": "Prismatic NCM811 modules",
-      "manufacturing_city": "Ingolstadt, Neckarsulm",
-      "charging_connector_type": "CCS2, NACS/CCS1, GB/T",
-      "autonomy_level": "L2+ Adaptive Driving Asst Plus",
-      "max_charging_speed": "270 kW (PPE) / 320 kW (GT)",
-      "battery_voltage_architecture": "800V PPE; 400V MEB",
-      "annual_production_capacity": "500,000 units"
     },
     {
       "name": "General Motors Company",
