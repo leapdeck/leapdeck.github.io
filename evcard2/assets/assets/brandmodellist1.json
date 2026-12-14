@@ -12,7 +12,7 @@
     "batterytype": "NCM prismatic",
     "torque": "460 Nm",
     "autonomy": "L2",
-    "dchargingtime": "28 min (10-80%)"
+    "dchargingtime": "28 min"
    },
    {
     "model": "Audi Q6 e-tron",
@@ -25,7 +25,7 @@
     "batterytype": "NCM prismatic",
     "torque": "585 Nm",
     "autonomy": "L2+",
-    "dchargingtime": "30 min (10-80%)"
+    "dchargingtime": "30 min"
    },
    {
     "model": "Audi A6 e-tron",
@@ -38,7 +38,7 @@
     "batterytype": "NCM prismatic",
     "torque": "550 Nm",
     "autonomy": "L2+",
-    "dchargingtime": "30 min (10-80%)"
+    "dchargingtime": "30 min"
    },
    {
     "model": "Audi e-tron GT",
@@ -51,7 +51,7 @@
     "batterytype": "NCM pouch",
     "torque": "830 Nm",
     "autonomy": "L2+",
-    "dchargingtime": "22 min (10-80%)"
+    "dchargingtime": "22 min"
    },
    {
     "model": "Audi Q8 e-tron",
@@ -64,7 +64,7 @@
     "batterytype": "NCM prismatic",
     "torque": "550 Nm",
     "autonomy": "L2+",
-    "dchargingtime": "31 min (10-80%)"
+    "dchargingtime": "31 min"
    }
   ],
   "BYD Company Limited": [
@@ -79,7 +79,7 @@
     "batterytype": "LFP Blade",
     "torque": "700 Nm",
     "autonomy": "L2+",
-    "dchargingtime": "30 min (10-80%)"
+    "dchargingtime": "30 min"
    },
    {
     "model": "BYD Tang EV",
@@ -92,7 +92,7 @@
     "batterytype": "LFP Blade",
     "torque": "900 Nm",
     "autonomy": "L2+",
-    "dchargingtime": "30 min (10-80%)"
+    "dchargingtime": "30 min"
    },
    {
     "model": "BYD Seal EV",
@@ -105,7 +105,7 @@
     "batterytype": "LFP Blade",
     "torque": "700 Nm",
     "autonomy": "L2+",
-    "dchargingtime": "30 min (10-80%)"
+    "dchargingtime": "30 min"
    },
    {
     "model": "BYD Atto 3",
@@ -118,7 +118,7 @@
     "batterytype": "LFP Blade",
     "torque": "343 Nm",
     "autonomy": "L2",
-    "dchargingtime": "37 min (10-80%)"
+    "dchargingtime": "37 min"
    },
    {
     "model": "BYD Dolphin",
@@ -131,7 +131,7 @@
     "batterytype": "LFP Blade",
     "torque": "310 Nm",
     "autonomy": "L2",
-    "dchargingtime": "38 min (10-80%)"
+    "dchargingtime": "38 min"
    }
   ],
   "Lucid Group, Inc.": [
@@ -146,7 +146,7 @@
     "batterytype": "NCM pouch",
     "torque": "650 Nm",
     "autonomy": "L2+",
-    "dchargingtime": "15 min (10-80%)"
+    "dchargingtime": "15 min"
    },
    {
     "model": "Lucid Air Touring",
@@ -159,7 +159,7 @@
     "batterytype": "NCM pouch",
     "torque": "900 Nm",
     "autonomy": "L2+",
-    "dchargingtime": "18 min (10-80%)"
+    "dchargingtime": "18 min"
    },
    {
     "model": "Lucid Air Grand Touring",
@@ -172,7 +172,7 @@
     "batterytype": "NCM pouch",
     "torque": "1200 Nm",
     "autonomy": "L2+",
-    "dchargingtime": "15 min (10-80%)"
+    "dchargingtime": "15 min"
    },
    {
     "model": "Lucid Air Sapphire",
@@ -185,7 +185,7 @@
     "batterytype": "NCM pouch",
     "torque": "2000 Nm",
     "autonomy": "L2+",
-    "dchargingtime": "12 min (10-80%)"
+    "dchargingtime": "12 min"
    },
    {
     "model": "Lucid Air Gravity",
@@ -198,7 +198,7 @@
     "batterytype": "NCM pouch",
     "torque": "1400 Nm",
     "autonomy": "L2+",
-    "dchargingtime": "16 min (10-80%)"
+    "dchargingtime": "16 min"
    }
   ],
   "XPeng Inc.": [
@@ -213,7 +213,7 @@
     "batterytype": "NCM ternary",
     "torque": "790 Nm",
     "autonomy": "L2+",
-    "dchargingtime": "30 min (10-80%)"
+    "dchargingtime": "30 min"
    },
    {
     "model": "CarSample2",
@@ -226,7 +226,7 @@
     "batterytype": "NCM ternary",
     "torque": "830 Nm",
     "autonomy": "L2+",
-    "dchargingtime": "30 min (10-80%)"
+    "dchargingtime": "30 min"
    },
    {
     "model": "CarSample3",
@@ -239,7 +239,7 @@
     "batterytype": "NCM ternary",
     "torque": "830 Nm",
     "autonomy": "L2+",
-    "dchargingtime": "28 min (10-80%)"
+    "dchargingtime": "28 min"
    }
   ]
  }
