@@ -15,7 +15,9 @@
    "autonomy_level": "L2+ Adaptive Driving Asst Plus",
    "max_charging_speed": "270 kW (PPE) / 320 kW (GT)",
    "battery_voltage_architecture": "800V PPE; 400V MEB",
-   "annual_production_capacity": "500,000 units"
+   "annual_production_capacity": "500,000 units",
+   "lat": 48.77,
+   "lng": 11.42
   },
   {
    "name": "BYD Company Limited",
@@ -32,7 +34,9 @@
    "autonomy_level": "L2+ DiPilot; L3 testing",
    "max_charging_speed": "1,000 kW (Super e-Platform)",
    "battery_voltage_architecture": "800V to 1,000V SiC",
-   "annual_production_capacity": "Over 4,500,000 NEVs"
+   "annual_production_capacity": "Over 4,500,000 NEVs",
+   "lat": 22.54,
+   "lng": 114.06
   },
   {
    "name": "Rivian Automotive, Inc.",
@@ -49,7 +53,9 @@
    "autonomy_level": "L2+ Rivian Autonomy Platform",
    "max_charging_speed": "220 kW peak DC",
    "battery_voltage_architecture": "400V architecture",
-   "annual_production_capacity": "215,000 units"
+   "annual_production_capacity": "215,000 units",
+   "lat": 40.52,
+   "lng": -89.35
   },
   {
    "name": "Lucid Group, Inc.",
@@ -66,7 +72,9 @@
    "autonomy_level": "L2+ DreamDrive Pro (LiDAR)",
    "max_charging_speed": "350 kW (Wunderbox)",
    "battery_voltage_architecture": "924V ultra-high voltage",
-   "annual_production_capacity": "90,000 units"
+   "annual_production_capacity": "90,000 units",
+   "lat": 32.88,
+   "lng": -111.76
   },
   {
    "name": "NIO Inc.",
@@ -83,7 +91,9 @@
    "autonomy_level": "L2+ NOP+; L3 ready",
    "max_charging_speed": "640 kW DC / 3-min Swap",
    "battery_voltage_architecture": "900V (ET9 / NT3.0)",
-   "annual_production_capacity": "600,000 units"
+   "annual_production_capacity": "600,000 units",
+   "lat": 31.82,
+   "lng": 117.23
   },
   {
    "name": "XPeng Inc.",
@@ -100,7 +110,9 @@
    "autonomy_level": "L2+ XNGP end-to-end AI",
    "max_charging_speed": "480 kW (S4) / 800 kW (S5)",
    "battery_voltage_architecture": "800V SiC (SEPA 2.0)",
-   "annual_production_capacity": "400,000 units"
+   "annual_production_capacity": "400,000 units",
+   "lat": 23.05,
+   "lng": 112.46
   },
   {
    "name": "Li Auto Inc.",
@@ -117,7 +129,9 @@
    "autonomy_level": "L2+ AD Max VLM driving",
    "max_charging_speed": "520 kW (5C ultra-fast)",
    "battery_voltage_architecture": "800V SiC architecture",
-   "annual_production_capacity": "700,000 NEVs"
+   "annual_production_capacity": "700,000 NEVs",
+   "lat": 31.81,
+   "lng": 119.97
   },
   {
    "name": "Hyundai Motor Company",
@@ -134,7 +148,9 @@
    "autonomy_level": "L2+ HDA 2; L4 robotaxis",
    "max_charging_speed": "350 kW peak DC",
    "battery_voltage_architecture": "800V E-GMP platform",
-   "annual_production_capacity": "1,200,000 EV target"
+   "annual_production_capacity": "1,200,000 EV target",
+   "lat": 35.54,
+   "lng": 129.31
   },
   {
    "name": "Kia Corporation",
@@ -151,7 +167,9 @@
    "autonomy_level": "L2+ HDA 2; L3 capable",
    "max_charging_speed": "350 kW (E-GMP)",
    "battery_voltage_architecture": "800V E-GMP; 400V compact",
-   "annual_production_capacity": "900,000 units"
+   "annual_production_capacity": "900,000 units",
+   "lat": 37.2,
+   "lng": 126.77
   },
   {
    "name": "Volkswagen AG",
@@ -168,7 +186,9 @@
    "autonomy_level": "L2+ Travel Assist; L4",
    "max_charging_speed": "200 kW (MEB) / 270 kW (PPE)",
    "battery_voltage_architecture": "400V MEB; 800V PPE",
-   "annual_production_capacity": "1,500,000 BEVs"
+   "annual_production_capacity": "1,500,000 BEVs",
+   "lat": 52.42,
+   "lng": 10.79
   },
   {
    "name": "BMW Group",
@@ -185,7 +205,9 @@
    "autonomy_level": "L2+ Highway Asst; L3 Personal",
    "max_charging_speed": "205 kW (Gen5) / 400 kW (Gen6)",
    "battery_voltage_architecture": "400V CLAR; 800V Neue Klasse",
-   "annual_production_capacity": "800,000 BEVs"
+   "annual_production_capacity": "800,000 BEVs",
+   "lat": 48.14,
+   "lng": 11.58
   },
   {
    "name": "Mercedes-Benz Group AG",
@@ -202,7 +224,9 @@
    "autonomy_level": "L3 DRIVE PILOT certified",
    "max_charging_speed": "320 kW (MMA platform)",
    "battery_voltage_architecture": "400V EVA2; 800V MMA/MB.EA",
-   "annual_production_capacity": "600,000 BEVs"
+   "annual_production_capacity": "600,000 BEVs",
+   "lat": 48.7,
+   "lng": 9.0
   },
   {
    "name": "Porsche AG",
@@ -219,7 +243,9 @@
    "autonomy_level": "L2+ Porsche InnoDrive",
    "max_charging_speed": "320 kW sustained DC",
    "battery_voltage_architecture": "800V J1 II & PPE",
-   "annual_production_capacity": "180,000 units"
+   "annual_production_capacity": "180,000 units",
+   "lat": 48.82,
+   "lng": 9.18
   },
   {
    "name": "General Motors Company",
@@ -236,7 +262,9 @@
    "autonomy_level": "L2+ Super Cruise hands-free",
    "max_charging_speed": "350 kW (BT1 platform)",
    "battery_voltage_architecture": "400V cars; 800V large trucks",
-   "annual_production_capacity": "1,000,000 units"
+   "annual_production_capacity": "1,000,000 units",
+   "lat": 42.33,
+   "lng": -83.05
   },
   {
    "name": "Ford Motor Company",
@@ -253,7 +281,9 @@
    "autonomy_level": "L2+ BlueCruise hands-free",
    "max_charging_speed": "185 kW peak DC",
    "battery_voltage_architecture": "400V (next-gen 800V in dev)",
-   "annual_production_capacity": "600,000 units"
+   "annual_production_capacity": "600,000 units",
+   "lat": 42.32,
+   "lng": -83.18
   },
   {
    "name": "Polestar Automotive",
@@ -270,7 +300,9 @@
    "autonomy_level": "L2+ Pilot Assist (LiDAR)",
    "max_charging_speed": "250 kW peak DC",
    "battery_voltage_architecture": "400V (2/3/4); 800V (5)",
-   "annual_production_capacity": "250,000 units"
+   "annual_production_capacity": "250,000 units",
+   "lat": 30.57,
+   "lng": 104.07
   },
   {
    "name": "Volvo Car AB",
@@ -287,7 +319,9 @@
    "autonomy_level": "L2+ Pilot Assist (LiDAR ready)",
    "max_charging_speed": "250 kW (EX90) / 350 kW (SPA3)",
    "battery_voltage_architecture": "400V (EX30/90); 800V (SPA3)",
-   "annual_production_capacity": "450,000 BEVs"
+   "annual_production_capacity": "450,000 BEVs",
+   "lat": 57.71,
+   "lng": 11.97
   },
   {
    "name": "Zeekr Intelligent Tech",
@@ -304,7 +338,9 @@
    "autonomy_level": "L2+ Haohan Driving 2.0 NOA",
    "max_charging_speed": "500 kW (5.5C ultra-fast)",
    "battery_voltage_architecture": "800V full-stack SEA platform",
-   "annual_production_capacity": "450,000 units"
+   "annual_production_capacity": "450,000 units",
+   "lat": 29.87,
+   "lng": 121.55
   },
   {
    "name": "Geely Automobile Holdings",
@@ -321,7 +357,9 @@
    "autonomy_level": "L2+ G-Pilot highway/urban",
    "max_charging_speed": "360 kW (GEA platform)",
    "battery_voltage_architecture": "400V & 800V GEA architecture",
-   "annual_production_capacity": "1,200,000 NEVs"
+   "annual_production_capacity": "1,200,000 NEVs",
+   "lat": 30.27,
+   "lng": 120.15
   },
   {
    "name": "SAIC Motor Corporation",
@@ -338,7 +376,9 @@
    "autonomy_level": "L2+ IM AD mapless NOA; L3",
    "max_charging_speed": "400 kW (900V platform)",
    "battery_voltage_architecture": "400V MSP; 800V/900V IM chassis",
-   "annual_production_capacity": "1,400,000 NEVs"
+   "annual_production_capacity": "1,400,000 NEVs",
+   "lat": 31.23,
+   "lng": 121.47
   },
   {
    "name": "Xiaomi EV",
@@ -355,7 +395,9 @@
    "autonomy_level": "L2+ Xiaomi Pilot Max NOA",
    "max_charging_speed": "480 kW (871V platform)",
    "battery_voltage_architecture": "871V SiC Modena platform",
-   "annual_production_capacity": "350,000 units"
+   "annual_production_capacity": "350,000 units",
+   "lat": 39.9,
+   "lng": 116.4
   },
   {
    "name": "Leapmotor",
@@ -372,7 +414,9 @@
    "autonomy_level": "L2+ Leapmotor Pilot (LiDAR)",
    "max_charging_speed": "240 kW (800V platform)",
    "battery_voltage_architecture": "400V & 800V LEAP 3.0",
-   "annual_production_capacity": "500,000 NEVs"
+   "annual_production_capacity": "500,000 NEVs",
+   "lat": 29.08,
+   "lng": 119.65
   },
   {
    "name": "VinFast Auto Ltd.",
@@ -389,7 +433,9 @@
    "autonomy_level": "L2+ ADAS highway/traffic",
    "max_charging_speed": "200 kW peak DC",
    "battery_voltage_architecture": "400V architecture",
-   "annual_production_capacity": "300,000 units"
+   "annual_production_capacity": "300,000 units",
+   "lat": 20.86,
+   "lng": 106.68
   },
   {
    "name": "Tata Passenger Electric",
@@ -406,7 +452,9 @@
    "autonomy_level": "L2 ADAS (Curvv.ev, Harrier.ev)",
    "max_charging_speed": "120 kW (acti.ev platform)",
    "battery_voltage_architecture": "400V acti.ev skateboard",
-   "annual_production_capacity": "300,000 units"
+   "annual_production_capacity": "300,000 units",
+   "lat": 18.52,
+   "lng": 73.86
   },
   {
    "name": "Mahindra Electric Auto",
@@ -423,7 +471,9 @@
    "autonomy_level": "L2+ ADAS (5 radars + vision)",
    "max_charging_speed": "175 kW peak DC",
    "battery_voltage_architecture": "400V INGLO skateboard",
-   "annual_production_capacity": "200,000 SUVs"
+   "annual_production_capacity": "200,000 SUVs",
+   "lat": 18.76,
+   "lng": 74.0
   },
   {
    "name": "Nissan Motor Co., Ltd.",
@@ -440,7 +490,9 @@
    "autonomy_level": "L2+ ProPILOT Assist 2.0",
    "max_charging_speed": "150 kW peak DC",
    "battery_voltage_architecture": "400V CMF-EV platform",
-   "annual_production_capacity": "500,000 BEVs"
+   "annual_production_capacity": "500,000 BEVs",
+   "lat": 36.57,
+   "lng": 139.88
   },
   {
    "name": "Toyota Motor Corporation",
@@ -457,7 +509,9 @@
    "autonomy_level": "L2+ Toyota Teammate Drive",
    "max_charging_speed": "150 kW (350 kW next-gen)",
    "battery_voltage_architecture": "400V e-TNGA (800V next-gen)",
-   "annual_production_capacity": "600,000 BEVs (1.5M target)"
+   "annual_production_capacity": "600,000 BEVs (1.5M target)",
+   "lat": 35.18,
+   "lng": 136.9
   },
   {
    "name": "Renault Group",
@@ -474,7 +528,9 @@
    "autonomy_level": "L2+ Active Driver Assist",
    "max_charging_speed": "150 kW (300 kW 800V)",
    "battery_voltage_architecture": "400V AmpR; 800V FlexEVan",
-   "annual_production_capacity": "500,000 BEVs"
+   "annual_production_capacity": "500,000 BEVs",
+   "lat": 50.37,
+   "lng": 3.02
   },
   {
    "name": "Stellantis N.V.",
@@ -491,7 +547,9 @@
    "autonomy_level": "L2+ STLA AutoDrive; L3",
    "max_charging_speed": "160 kW (Medium) / 350 kW",
    "battery_voltage_architecture": "400V Small/Med; 800V Large",
-   "annual_production_capacity": "1,100,000 BEVs"
+   "annual_production_capacity": "1,100,000 BEVs",
+   "lat": 47.2,
+   "lng": 6.76
   }
  ]
 }
