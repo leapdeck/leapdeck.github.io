@@ -36476,9 +36476,9 @@ var s=this.d
 s===$&&A.a()
 s=s.x
 s===$&&A.a()
-return-2.1816615649929116+s*2*2.1816615649929116},
+return-2.007128639793479+s*2*2.007128639793479},
 gxu(){var s=this.r,r=this.e
-return B.c.ce(s?r:r+this.gE8(),-2.1816615649929116,2.1816615649929116)},
+return B.c.ce(s?r:r+this.gE8(),-2.007128639793479,2.007128639793479)},
 Z9(a){var s,r=this
 r.r=!0
 r.e=r.gxu()-r.gE8()
@@ -36540,7 +36540,7 @@ p=l.a
 return A.o0(k,A.oW(A.p1(B.ah,A.d([r,A.l2(A.a1S(B.ah,A.oW(j*s>0?p.e:p.f,h,i),k,q,!0),k,k)],t.F),B.a4,B.cp),h+96,i+96),B.ak,!1,k,k,k,k,k,k,k,k,k,l.gZ6(),l.gZ8(),l.gZa(),k,k,k,k,k,k,k,k)}}
 A.a3K.prototype={
 $0(){var s=this.a,r=this.b.d
-s.e=B.c.ce(s.e+r.a*0.008,-2.1816615649929116,2.1816615649929116)
+s.e=B.c.ce(s.e-r.a*0.008,-2.007128639793479,2.007128639793479)
 s.f=B.c.ce(s.f+r.b*0.004,-0.6,0.6)},
 $S:0}
 A.zC.prototype={
